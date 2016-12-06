@@ -5,7 +5,7 @@
 - [ ] checkAuthPassword
 - [ ] requestAuthPasswordRecovery
 - [ ] recoverAuthPassword
-- [x] resetAuth
+- [x] [resetAuth](https://github.com/rizaumami/tdcli.lua/wiki/resetAuth)
 - [ ] checkAuthBotToken
 - [x] getPasswordState
 - [x] setPassword
