@@ -45,7 +45,7 @@
 - [x] [editMessageText](https://github.com/rizaumami/tdcli.lua/wiki/editMessageText)
 - [x] [editMessageCaption](https://github.com/rizaumami/tdcli.lua/wiki/editMessageCaption)
 - [ ] editMessageReplyMarkup
-- [ []](https://github.com/rizaumami/tdcli.lua/wiki/]) editInlineMessageText
+- [ ] editInlineMessageText
 - [ ] editInlineMessageCaption
 - [ ] editInlineMessageReplyMarkup
 - [ ] getInlineQueryResults
