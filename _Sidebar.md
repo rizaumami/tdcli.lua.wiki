@@ -1,4 +1,4 @@
-- [x] getAuthState
+- [x] [getAuthState](https://github.com/rizaumami/tdcli.lua/wiki/getAuthState)
 - [ ] setAuthPhoneNumber
 - [ ] resendAuthCode
 - [ ] checkAuthCode
