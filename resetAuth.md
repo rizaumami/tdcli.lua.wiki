@@ -6,12 +6,13 @@ If `force` == `true` then succeeds almost immediately without cleaning anything 
 resetAuth()
 resetAuth(force)
 ```
-**Example**:  
-Soft log out from currently logged in user.  
+## Example  
+* Soft log out from currently logged in user.  
 ```lua
 resetAuth()
+resetAuth(false)
 ```
-Log out from currently logged in user and delete all of its local data.
+* Log out from currently logged in user and delete all of its local data.
 ```lua
-resetAuth(force)
+resetAuth(true)
 ```
