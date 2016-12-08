@@ -1,198 +1,191 @@
-- [x] [getAuthState](https://github.com/rizaumami/tdcli.lua/wiki/getAuthState)
-- [ ] setAuthPhoneNumber
-- [ ] resendAuthCode
-- [ ] checkAuthCode
-- [ ] checkAuthPassword
-- [ ] requestAuthPasswordRecovery
-- [ ] recoverAuthPassword
-- [x] [resetAuth](https://github.com/rizaumami/tdcli.lua/wiki/resetAuth)
-- [ ] checkAuthBotToken
-- [x] [getPasswordState](https://github.com/rizaumami/tdcli.lua/wiki/getPasswordState)
-- [x] [setPassword](https://github.com/rizaumami/tdcli.lua/wiki/setPassword)
-- [x] [getRecoveryEmail](https://github.com/rizaumami/tdcli.lua/wiki/getRecoveryEmail)
-- [x] [setRecoveryEmail](https://github.com/rizaumami/tdcli.lua/wiki/setRecoveryEmail)
-- [x] [requestPasswordRecovery](https://github.com/rizaumami/tdcli.lua/wiki/requestPasswordRecovery)
-- [x] [recoverPassword](https://github.com/rizaumami/tdcli.lua/wiki/recoverPassword)
-- [x] [getMe](https://github.com/rizaumami/tdcli.lua/wiki/getMe)
-- [x] [getUser](https://github.com/rizaumami/tdcli.lua/wiki/getUser)
-- [x] [getUserFull](https://github.com/rizaumami/tdcli.lua/wiki/getUserFull)
-- [x] [getGroup](https://github.com/rizaumami/tdcli.lua/wiki/getGroup)
-- [x] [getGroupFull](https://github.com/rizaumami/tdcli.lua/wiki/getGroupFull)
-- [x] [getChannel](https://github.com/rizaumami/tdcli.lua/wiki/getChannel)
-- [x] [getChannelFull](https://github.com/rizaumami/tdcli.lua/wiki/getChannelFull)
-- [x] [getChat](https://github.com/rizaumami/tdcli.lua/wiki/getChat)
-- [x] [getMessage](https://github.com/rizaumami/tdcli.lua/wiki/getMessage)
-- [x] [getMessages](https://github.com/rizaumami/tdcli.lua/wiki/getMessages)
-- [x] [getFile](https://github.com/rizaumami/tdcli.lua/wiki/getFile)
-- [x] [getFilePersistent](https://github.com/rizaumami/tdcli.lua/wiki/getFilePersistent)
-- [x] [getChats](https://github.com/rizaumami/tdcli.lua/wiki/getChats)
-- [x] [searchPublicChat](https://github.com/rizaumami/tdcli.lua/wiki/searchPublicChat)
-- [x] [searchPublicChats](https://github.com/rizaumami/tdcli.lua/wiki/searchPublicChats)
-- [x] [searchChats](https://github.com/rizaumami/tdcli.lua/wiki/searchChats)
-- [x] [addRecentlyFoundChat](https://github.com/rizaumami/tdcli.lua/wiki/addRecentlyFoundChat)
-- [x] [deleteRecentlyFoundChat](https://github.com/rizaumami/tdcli.lua/wiki/deleteRecentlyFoundChat)
-- [x] [deleteRecentlyFoundChats](https://github.com/rizaumami/tdcli.lua/wiki/deleteRecentlyFoundChats)
-- [x] [getCommonChats](https://github.com/rizaumami/tdcli.lua/wiki/getCommonChats)
-- [x] [getChatHistory](https://github.com/rizaumami/tdcli.lua/wiki/getChatHistory)
-- [x] [deleteChatHistory](https://github.com/rizaumami/tdcli.lua/wiki/deleteChatHistory)
-- [x] [searchChatMessages](https://github.com/rizaumami/tdcli.lua/wiki/searchChatMessages)
-- [x] [searchMessages](https://github.com/rizaumami/tdcli.lua/wiki/searchMessages)
-- [x] [sendMessage](https://github.com/rizaumami/tdcli.lua/wiki/sendMessage)
-- [x] [sendBotStartMessage](https://github.com/rizaumami/tdcli.lua/wiki/sendBotStartMessage)
-- [ ] sendInlineQueryResultMessage
-- [x] [forwardMessages](https://github.com/rizaumami/tdcli.lua/wiki/forwardMessages)
-- [x] [deleteMessages](https://github.com/rizaumami/tdcli.lua/wiki/deleteMessages)
-- [x] [editMessageText](https://github.com/rizaumami/tdcli.lua/wiki/editMessageText)
-- [x] [editMessageCaption](https://github.com/rizaumami/tdcli.lua/wiki/editMessageCaption)
-- [ ] editMessageReplyMarkup
-- [ ] editInlineMessageText
-- [ ] editInlineMessageCaption
-- [ ] editInlineMessageReplyMarkup
-- [ ] getInlineQueryResults
-- [ ] answerInlineQuery
-- [ ] getCallbackQueryAnswer
-- [ ] answerCallbackQuery
-- [ ] setGameScore
-- [ ] setInlineGameScore
-- [ ] getGameHighScores
-- [ ] getInlineGameHighScores
-- [ ] deleteChatReplyMarkup
-- [x] [sendChatAction](https://github.com/rizaumami/tdcli.lua/wiki/sendChatAction)
-- [x] [openChat](https://github.com/rizaumami/tdcli.lua/wiki/openChat)
-- [x] [closeChat](https://github.com/rizaumami/tdcli.lua/wiki/closeChat)
-- [x] [viewMessages](https://github.com/rizaumami/tdcli.lua/wiki/viewMessages)
-- [x] [openMessageContent](https://github.com/rizaumami/tdcli.lua/wiki/openMessageContent)
-- [x] [createPrivateChat](https://github.com/rizaumami/tdcli.lua/wiki/createPrivateChat)
-- [x] [createGroupChat](https://github.com/rizaumami/tdcli.lua/wiki/createGroupChat)
-- [x] [createChannelChat](https://github.com/rizaumami/tdcli.lua/wiki/createChannelChat)
-- [ ] createSecretChat
-- [x] [createNewGroupChat](https://github.com/rizaumami/tdcli.lua/wiki/createNewGroupChat)
-- [x] [createNewChannelChat](https://github.com/rizaumami/tdcli.lua/wiki/createNewChannelChat)
-- [ ] createNewSecretChat
-- [x] [migrateGroupChatToChannelChat](https://github.com/rizaumami/tdcli.lua/wiki/migrateGroupChatToChannelChat)
-- [x] [changeChatTitle](https://github.com/rizaumami/tdcli.lua/wiki/changeChatTitle)
-- [x] [changeChatPhoto](https://github.com/rizaumami/tdcli.lua/wiki/changeChatPhoto)
-- [x] [changeChatDraftMessage](https://github.com/rizaumami/tdcli.lua/wiki/changeChatDraftMessage)
-- [x] [addChatMember](https://github.com/rizaumami/tdcli.lua/wiki/addChatMember)
-- [x] [addChatMembers](https://github.com/rizaumami/tdcli.lua/wiki/addChatMembers)
-- [x] [changeChatMemberStatus](https://github.com/rizaumami/tdcli.lua/wiki/changeChatMemberStatus)
-- [x] [getChatMember](https://github.com/rizaumami/tdcli.lua/wiki/getChatMember)
-- [x] [downloadFile](https://github.com/rizaumami/tdcli.lua/wiki/downloadFile)
-- [x] [cancelDownloadFile](https://github.com/rizaumami/tdcli.lua/wiki/cancelDownloadFile)
-- [x] [exportChatInviteLink](https://github.com/rizaumami/tdcli.lua/wiki/exportChatInviteLink)
-- [x] [checkChatInviteLink](https://github.com/rizaumami/tdcli.lua/wiki/checkChatInviteLink)
-- [x] [importChatInviteLink](https://github.com/rizaumami/tdcli.lua/wiki/importChatInviteLink)
-- [x] [blockUser](https://github.com/rizaumami/tdcli.lua/wiki/blockUser)
-- [x] [unblockUser](https://github.com/rizaumami/tdcli.lua/wiki/unblockUser)
-- [x] [getBlockedUsers](https://github.com/rizaumami/tdcli.lua/wiki/getBlockedUsers)
-- [x] [importContacts](https://github.com/rizaumami/tdcli.lua/wiki/importContacts)
-- [x] [searchContacts](https://github.com/rizaumami/tdcli.lua/wiki/searchContacts)
-- [x] [deleteContacts](https://github.com/rizaumami/tdcli.lua/wiki/deleteContacts)
-- [x] [getUserProfilePhotos](https://github.com/rizaumami/tdcli.lua/wiki/getUserProfilePhotos)
-- [x] [getStickers](https://github.com/rizaumami/tdcli.lua/wiki/getStickers)
-- [x] [getStickerSets](https://github.com/rizaumami/tdcli.lua/wiki/getStickerSets)
-- [x] [getStickerSet](https://github.com/rizaumami/tdcli.lua/wiki/getStickerSet)
-- [x] [searchStickerSet](https://github.com/rizaumami/tdcli.lua/wiki/searchStickerSet)
-- [ ] updateStickerSet
-- [x] [getSavedAnimations](https://github.com/rizaumami/tdcli.lua/wiki/getSavedAnimations)
-- [x] [addSavedAnimation](https://github.com/rizaumami/tdcli.lua/wiki/addSavedAnimation)
-- [x] [deleteSavedAnimation](https://github.com/rizaumami/tdcli.lua/wiki/deleteSavedAnimation)
-- [x] [getRecentInlineBots](https://github.com/rizaumami/tdcli.lua/wiki/getRecentInlineBots)
-- [x] [getWebPagePreview](https://github.com/rizaumami/tdcli.lua/wiki/getWebPagePreview)
-- [x] [getNotificationSettings](https://github.com/rizaumami/tdcli.lua/wiki/getNotificationSettings)
-- [x] [setNotificationSettings](https://github.com/rizaumami/tdcli.lua/wiki/setNotificationSettings)
-- [x] [setProfilePhoto](https://github.com/rizaumami/tdcli.lua/wiki/setProfilePhoto)
-- [ ] deleteProfilePhoto
-- [x] [changeName](https://github.com/rizaumami/tdcli.lua/wiki/changeName)
-- [x] [changeAbout](https://github.com/rizaumami/tdcli.lua/wiki/changeAbout)
-- [x] [changeUsername](https://github.com/rizaumami/tdcli.lua/wiki/changeUsername)
-- [x] [changePhoneNumber](https://github.com/rizaumami/tdcli.lua/wiki/changePhoneNumber)
-- [ ] resendChangePhoneNumberCode
-- [ ] checkChangePhoneNumberCode
-- [x] [getActiveSessions](https://github.com/rizaumami/tdcli.lua/wiki/getActiveSessions)
-- [ ] terminateSession
-- [ ] terminateAllOtherSessions
-- [x] [toggleGroupEditors](https://github.com/rizaumami/tdcli.lua/wiki/toggleGroupEditors)
-- [x] [changeChannelUsername](https://github.com/rizaumami/tdcli.lua/wiki/changeChannelUsername)
-- [x] [toggleChannelInvites](https://github.com/rizaumami/tdcli.lua/wiki/toggleChannelInvites)
-- [x] [toggleChannelSignMessages](https://github.com/rizaumami/tdcli.lua/wiki/toggleChannelSignMessages)
-- [x] [changeChannelAbout](https://github.com/rizaumami/tdcli.lua/wiki/changeChannelAbout)
-- [x] [pinChannelMessage](https://github.com/rizaumami/tdcli.lua/wiki/pinChannelMessage)
-- [x] [unpinChannelMessage](https://github.com/rizaumami/tdcli.lua/wiki/unpinChannelMessage)
-- [x] [reportChannelSpam](https://github.com/rizaumami/tdcli.lua/wiki/reportChannelSpam)
-- [x] [getChannelMembers](https://github.com/rizaumami/tdcli.lua/wiki/getChannelMembers)
-- [x] [deleteChannel](https://github.com/rizaumami/tdcli.lua/wiki/deleteChannel)
-- [x] [getSupportUser](https://github.com/rizaumami/tdcli.lua/wiki/getSupportUser)
-- [x] [getWallpapers](https://github.com/rizaumami/tdcli.lua/wiki/getWallpapers)
-- [ ] registerDevice
-- [x] [getDeviceTokens](https://github.com/rizaumami/tdcli.lua/wiki/getDeviceTokens)
-- [ ] setPrivacy
-- [x] [getPrivacy](https://github.com/rizaumami/tdcli.lua/wiki/getPrivacy)
-- [x] [getOption](https://github.com/rizaumami/tdcli.lua/wiki/getOption)
-- [x] [setOption](https://github.com/rizaumami/tdcli.lua/wiki/setOption)
-- [x] [changeAccountTtl](https://github.com/rizaumami/tdcli.lua/wiki/changeAccountTtl)
-- [x] [getAccountTtl](https://github.com/rizaumami/tdcli.lua/wiki/getAccountTtl)
-- [ ] deleteAccount
-- [x] [getChatReportSpamState](https://github.com/rizaumami/tdcli.lua/wiki/getChatReportSpamState)
-- [x] [changeChatReportSpamState](https://github.com/rizaumami/tdcli.lua/wiki/changeChatReportSpamState)
-- [ ] setBotUpdatesStatus
-- [x] [setAlarm](https://github.com/rizaumami/tdcli.lua/wiki/setAlarm)
-- [x] [account_change_username](https://github.com/rizaumami/tdcli.lua/wiki/account_change_username)
-- [x] [account_change_name](https://github.com/rizaumami/tdcli.lua/wiki/account_change_name)
-- [x] [account_change_photo](https://github.com/rizaumami/tdcli.lua/wiki/account_change_photo)
-- [x] [add_contact](https://github.com/rizaumami/tdcli.lua/wiki/add_contact)
-- [x] [block_user](https://github.com/rizaumami/tdcli.lua/wiki/block_user)
-- [x] [channel_get_admins](https://github.com/rizaumami/tdcli.lua/wiki/channel_get_admins)
-- [x] [channel_get_bots](https://github.com/rizaumami/tdcli.lua/wiki/channel_get_bots)
-- [x] [channel_get_kicked](https://github.com/rizaumami/tdcli.lua/wiki/channel_get_kicked)
-- [x] [channel_get_members](https://github.com/rizaumami/tdcli.lua/wiki/channel_get_members)
-- [x] [channel_change_about](https://github.com/rizaumami/tdcli.lua/wiki/channel_change_about)
-- [x] [channel_change_username](https://github.com/rizaumami/tdcli.lua/wiki/channel_change_username)
-- [x] [channel_edit](https://github.com/rizaumami/tdcli.lua/wiki/channel_edit)
-- [x] [chat_add_user](https://github.com/rizaumami/tdcli.lua/wiki/chat_add_user)
-- [x] [chat_change_photo](https://github.com/rizaumami/tdcli.lua/wiki/chat_change_photo)
-- [x] [chat_change_title](https://github.com/rizaumami/tdcli.lua/wiki/chat_change_title)
-- [x] [chat_change_role](https://github.com/rizaumami/tdcli.lua/wiki/chat_change_role)
-- [x] [chat_del_user](https://github.com/rizaumami/tdcli.lua/wiki/chat_del_user)
-- [x] [chat_info](https://github.com/rizaumami/tdcli.lua/wiki/chat_info)
-- [x] [chat_join](https://github.com/rizaumami/tdcli.lua/wiki/chat_join)
-- [x] [chat_leave](https://github.com/rizaumami/tdcli.lua/wiki/chat_leave)
-- [x] [chat_check_invite_link](https://github.com/rizaumami/tdcli.lua/wiki/chat_check_invite_link)
-- [x] [chat_create_broadcast](https://github.com/rizaumami/tdcli.lua/wiki/chat_create_broadcast)
-- [x] [chat_create_group](https://github.com/rizaumami/tdcli.lua/wiki/chat_create_group)
-- [x] [chat_create_supergroup](https://github.com/rizaumami/tdcli.lua/wiki/chat_create_supergroup)
-- [x] [chat_export_invite_link](https://github.com/rizaumami/tdcli.lua/wiki/chat_export_invite_link)
-- [x] [chat_import_invite_link](https://github.com/rizaumami/tdcli.lua/wiki/chat_import_invite_link)
-- [x] [contact_list](https://github.com/rizaumami/tdcli.lua/wiki/contact_list)
-- [x] [contact_delete](https://github.com/rizaumami/tdcli.lua/wiki/contact_delete)
-- [x] [delete_msg](https://github.com/rizaumami/tdcli.lua/wiki/delete_msg)
-- [x] [dialog_list](https://github.com/rizaumami/tdcli.lua/wiki/dialog_list)
-- [x] [fwd](https://github.com/rizaumami/tdcli.lua/wiki/fwd)
-- [x] [get_message](https://github.com/rizaumami/tdcli.lua/wiki/get_message)
-- [x] [group_upgrade](https://github.com/rizaumami/tdcli.lua/wiki/group_upgrade)
-- [x] [history](https://github.com/rizaumami/tdcli.lua/wiki/history)
-- [x] [mark_read](https://github.com/rizaumami/tdcli.lua/wiki/mark_read)
-- [x] [msg](https://github.com/rizaumami/tdcli.lua/wiki/msg)
-- [x] [mute](https://github.com/rizaumami/tdcli.lua/wiki/mute)
-- [x] [pin_message](https://github.com/rizaumami/tdcli.lua/wiki/pin_message)
-- [ ] push_button
-- [x] [resolve_username](https://github.com/rizaumami/tdcli.lua/wiki/resolve_username)
-- [x] [reply](https://github.com/rizaumami/tdcli.lua/wiki/reply)
-- [x] [reply_file](https://github.com/rizaumami/tdcli.lua/wiki/reply_file)
-- [ ] reply_fwd
-- [x] [reply_location](https://github.com/rizaumami/tdcli.lua/wiki/reply_location)
-- [x] [search](https://github.com/rizaumami/tdcli.lua/wiki/search)
-- [x] [send_file](https://github.com/rizaumami/tdcli.lua/wiki/send_file)
-- [x] [send_location](https://github.com/rizaumami/tdcli.lua/wiki/send_location)
-- [x] [send_typing](https://github.com/rizaumami/tdcli.lua/wiki/send_typing)
-- [x] [start_bot](https://github.com/rizaumami/tdcli.lua/wiki/start_bot)
-- [x] [timer](https://github.com/rizaumami/tdcli.lua/wiki/timer)
-- [x] [unblock_user](https://github.com/rizaumami/tdcli.lua/wiki/unblock_user)
-- [x] [unmute](https://github.com/rizaumami/tdcli.lua/wiki/unmute)
-
-Option | Description
--------|------------
-
-## Example
-```lua
-```
+- [getAuthState](https://github.com/rizaumami/tdcli.lua/wiki/getAuthState)
+- setAuthPhoneNumber
+- resendAuthCode
+- checkAuthCode
+- checkAuthPassword
+- requestAuthPasswordRecovery
+- recoverAuthPassword
+- [resetAuth](https://github.com/rizaumami/tdcli.lua/wiki/resetAuth)
+- checkAuthBotToken
+- [getPasswordState](https://github.com/rizaumami/tdcli.lua/wiki/getPasswordState)
+- [setPassword](https://github.com/rizaumami/tdcli.lua/wiki/setPassword)
+- [getRecoveryEmail](https://github.com/rizaumami/tdcli.lua/wiki/getRecoveryEmail)
+- [setRecoveryEmail](https://github.com/rizaumami/tdcli.lua/wiki/setRecoveryEmail)
+- [requestPasswordRecovery](https://github.com/rizaumami/tdcli.lua/wiki/requestPasswordRecovery)
+- [recoverPassword](https://github.com/rizaumami/tdcli.lua/wiki/recoverPassword)
+- [getMe](https://github.com/rizaumami/tdcli.lua/wiki/getMe)
+- [getUser](https://github.com/rizaumami/tdcli.lua/wiki/getUser)
+- [getUserFull](https://github.com/rizaumami/tdcli.lua/wiki/getUserFull)
+- [getGroup](https://github.com/rizaumami/tdcli.lua/wiki/getGroup)
+- [getGroupFull](https://github.com/rizaumami/tdcli.lua/wiki/getGroupFull)
+- [getChannel](https://github.com/rizaumami/tdcli.lua/wiki/getChannel)
+- [getChannelFull](https://github.com/rizaumami/tdcli.lua/wiki/getChannelFull)
+- [getChat](https://github.com/rizaumami/tdcli.lua/wiki/getChat)
+- [getMessage](https://github.com/rizaumami/tdcli.lua/wiki/getMessage)
+- [getMessages](https://github.com/rizaumami/tdcli.lua/wiki/getMessages)
+- [getFile](https://github.com/rizaumami/tdcli.lua/wiki/getFile)
+- [getFilePersistent](https://github.com/rizaumami/tdcli.lua/wiki/getFilePersistent)
+- [getChats](https://github.com/rizaumami/tdcli.lua/wiki/getChats)
+- [searchPublicChat](https://github.com/rizaumami/tdcli.lua/wiki/searchPublicChat)
+- [searchPublicChats](https://github.com/rizaumami/tdcli.lua/wiki/searchPublicChats)
+- [searchChats](https://github.com/rizaumami/tdcli.lua/wiki/searchChats)
+- [addRecentlyFoundChat](https://github.com/rizaumami/tdcli.lua/wiki/addRecentlyFoundChat)
+- [deleteRecentlyFoundChat](https://github.com/rizaumami/tdcli.lua/wiki/deleteRecentlyFoundChat)
+- [deleteRecentlyFoundChats](https://github.com/rizaumami/tdcli.lua/wiki/deleteRecentlyFoundChats)
+- [getCommonChats](https://github.com/rizaumami/tdcli.lua/wiki/getCommonChats)
+- [getChatHistory](https://github.com/rizaumami/tdcli.lua/wiki/getChatHistory)
+- [deleteChatHistory](https://github.com/rizaumami/tdcli.lua/wiki/deleteChatHistory)
+- [searchChatMessages](https://github.com/rizaumami/tdcli.lua/wiki/searchChatMessages)
+- [searchMessages](https://github.com/rizaumami/tdcli.lua/wiki/searchMessages)
+- [sendMessage](https://github.com/rizaumami/tdcli.lua/wiki/sendMessage)
+- [sendBotStartMessage](https://github.com/rizaumami/tdcli.lua/wiki/sendBotStartMessage)
+- sendInlineQueryResultMessage
+- [forwardMessages](https://github.com/rizaumami/tdcli.lua/wiki/forwardMessages)
+- [deleteMessages](https://github.com/rizaumami/tdcli.lua/wiki/deleteMessages)
+- [editMessageText](https://github.com/rizaumami/tdcli.lua/wiki/editMessageText)
+- [editMessageCaption](https://github.com/rizaumami/tdcli.lua/wiki/editMessageCaption)
+- editMessageReplyMarkup
+- editInlineMessageText
+- editInlineMessageCaption
+- editInlineMessageReplyMarkup
+- getInlineQueryResults
+- answerInlineQuery
+- getCallbackQueryAnswer
+- answerCallbackQuery
+- setGameScore
+- setInlineGameScore
+- getGameHighScores
+- getInlineGameHighScores
+- deleteChatReplyMarkup
+- [sendChatAction](https://github.com/rizaumami/tdcli.lua/wiki/sendChatAction)
+- [openChat](https://github.com/rizaumami/tdcli.lua/wiki/openChat)
+- [closeChat](https://github.com/rizaumami/tdcli.lua/wiki/closeChat)
+- [viewMessages](https://github.com/rizaumami/tdcli.lua/wiki/viewMessages)
+- [openMessageContent](https://github.com/rizaumami/tdcli.lua/wiki/openMessageContent)
+- [createPrivateChat](https://github.com/rizaumami/tdcli.lua/wiki/createPrivateChat)
+- [createGroupChat](https://github.com/rizaumami/tdcli.lua/wiki/createGroupChat)
+- [createChannelChat](https://github.com/rizaumami/tdcli.lua/wiki/createChannelChat)
+- createSecretChat
+- [createNewGroupChat](https://github.com/rizaumami/tdcli.lua/wiki/createNewGroupChat)
+- [createNewChannelChat](https://github.com/rizaumami/tdcli.lua/wiki/createNewChannelChat)
+- createNewSecretChat
+- [migrateGroupChatToChannelChat](https://github.com/rizaumami/tdcli.lua/wiki/migrateGroupChatToChannelChat)
+- [changeChatTitle](https://github.com/rizaumami/tdcli.lua/wiki/changeChatTitle)
+- [changeChatPhoto](https://github.com/rizaumami/tdcli.lua/wiki/changeChatPhoto)
+- [changeChatDraftMessage](https://github.com/rizaumami/tdcli.lua/wiki/changeChatDraftMessage)
+- [addChatMember](https://github.com/rizaumami/tdcli.lua/wiki/addChatMember)
+- [addChatMembers](https://github.com/rizaumami/tdcli.lua/wiki/addChatMembers)
+- [changeChatMemberStatus](https://github.com/rizaumami/tdcli.lua/wiki/changeChatMemberStatus)
+- [getChatMember](https://github.com/rizaumami/tdcli.lua/wiki/getChatMember)
+- [downloadFile](https://github.com/rizaumami/tdcli.lua/wiki/downloadFile)
+- [cancelDownloadFile](https://github.com/rizaumami/tdcli.lua/wiki/cancelDownloadFile)
+- [exportChatInviteLink](https://github.com/rizaumami/tdcli.lua/wiki/exportChatInviteLink)
+- [checkChatInviteLink](https://github.com/rizaumami/tdcli.lua/wiki/checkChatInviteLink)
+- [importChatInviteLink](https://github.com/rizaumami/tdcli.lua/wiki/importChatInviteLink)
+- [blockUser](https://github.com/rizaumami/tdcli.lua/wiki/blockUser)
+- [unblockUser](https://github.com/rizaumami/tdcli.lua/wiki/unblockUser)
+- [getBlockedUsers](https://github.com/rizaumami/tdcli.lua/wiki/getBlockedUsers)
+- [importContacts](https://github.com/rizaumami/tdcli.lua/wiki/importContacts)
+- [searchContacts](https://github.com/rizaumami/tdcli.lua/wiki/searchContacts)
+- [deleteContacts](https://github.com/rizaumami/tdcli.lua/wiki/deleteContacts)
+- [getUserProfilePhotos](https://github.com/rizaumami/tdcli.lua/wiki/getUserProfilePhotos)
+- [getStickers](https://github.com/rizaumami/tdcli.lua/wiki/getStickers)
+- [getStickerSets](https://github.com/rizaumami/tdcli.lua/wiki/getStickerSets)
+- [getStickerSet](https://github.com/rizaumami/tdcli.lua/wiki/getStickerSet)
+- [searchStickerSet](https://github.com/rizaumami/tdcli.lua/wiki/searchStickerSet)
+- updateStickerSet
+- [getSavedAnimations](https://github.com/rizaumami/tdcli.lua/wiki/getSavedAnimations)
+- [addSavedAnimation](https://github.com/rizaumami/tdcli.lua/wiki/addSavedAnimation)
+- [deleteSavedAnimation](https://github.com/rizaumami/tdcli.lua/wiki/deleteSavedAnimation)
+- [getRecentInlineBots](https://github.com/rizaumami/tdcli.lua/wiki/getRecentInlineBots)
+- [getWebPagePreview](https://github.com/rizaumami/tdcli.lua/wiki/getWebPagePreview)
+- [getNotificationSettings](https://github.com/rizaumami/tdcli.lua/wiki/getNotificationSettings)
+- [setNotificationSettings](https://github.com/rizaumami/tdcli.lua/wiki/setNotificationSettings)
+- [setProfilePhoto](https://github.com/rizaumami/tdcli.lua/wiki/setProfilePhoto)
+- deleteProfilePhoto
+- [changeName](https://github.com/rizaumami/tdcli.lua/wiki/changeName)
+- [changeAbout](https://github.com/rizaumami/tdcli.lua/wiki/changeAbout)
+- [changeUsername](https://github.com/rizaumami/tdcli.lua/wiki/changeUsername)
+- [changePhoneNumber](https://github.com/rizaumami/tdcli.lua/wiki/changePhoneNumber)
+- resendChangePhoneNumberCode
+- checkChangePhoneNumberCode
+- [getActiveSessions](https://github.com/rizaumami/tdcli.lua/wiki/getActiveSessions)
+- terminateSession
+- terminateAllOtherSessions
+- [toggleGroupEditors](https://github.com/rizaumami/tdcli.lua/wiki/toggleGroupEditors)
+- [changeChannelUsername](https://github.com/rizaumami/tdcli.lua/wiki/changeChannelUsername)
+- [toggleChannelInvites](https://github.com/rizaumami/tdcli.lua/wiki/toggleChannelInvites)
+- [toggleChannelSignMessages](https://github.com/rizaumami/tdcli.lua/wiki/toggleChannelSignMessages)
+- [changeChannelAbout](https://github.com/rizaumami/tdcli.lua/wiki/changeChannelAbout)
+- [pinChannelMessage](https://github.com/rizaumami/tdcli.lua/wiki/pinChannelMessage)
+- [unpinChannelMessage](https://github.com/rizaumami/tdcli.lua/wiki/unpinChannelMessage)
+- [reportChannelSpam](https://github.com/rizaumami/tdcli.lua/wiki/reportChannelSpam)
+- [getChannelMembers](https://github.com/rizaumami/tdcli.lua/wiki/getChannelMembers)
+- [deleteChannel](https://github.com/rizaumami/tdcli.lua/wiki/deleteChannel)
+- [getSupportUser](https://github.com/rizaumami/tdcli.lua/wiki/getSupportUser)
+- [getWallpapers](https://github.com/rizaumami/tdcli.lua/wiki/getWallpapers)
+- registerDevice
+- [getDeviceTokens](https://github.com/rizaumami/tdcli.lua/wiki/getDeviceTokens)
+- setPrivacy
+- [getPrivacy](https://github.com/rizaumami/tdcli.lua/wiki/getPrivacy)
+- [getOption](https://github.com/rizaumami/tdcli.lua/wiki/getOption)
+- [setOption](https://github.com/rizaumami/tdcli.lua/wiki/setOption)
+- [changeAccountTtl](https://github.com/rizaumami/tdcli.lua/wiki/changeAccountTtl)
+- [getAccountTtl](https://github.com/rizaumami/tdcli.lua/wiki/getAccountTtl)
+- deleteAccount
+- [getChatReportSpamState](https://github.com/rizaumami/tdcli.lua/wiki/getChatReportSpamState)
+- [changeChatReportSpamState](https://github.com/rizaumami/tdcli.lua/wiki/changeChatReportSpamState)
+- setBotUpdatesStatus
+- [setAlarm](https://github.com/rizaumami/tdcli.lua/wiki/setAlarm)
+- [account_change_username](https://github.com/rizaumami/tdcli.lua/wiki/account_change_username)
+- [account_change_name](https://github.com/rizaumami/tdcli.lua/wiki/account_change_name)
+- [account_change_photo](https://github.com/rizaumami/tdcli.lua/wiki/account_change_photo)
+- [add_contact](https://github.com/rizaumami/tdcli.lua/wiki/add_contact)
+- [block_user](https://github.com/rizaumami/tdcli.lua/wiki/block_user)
+- [channel_get_admins](https://github.com/rizaumami/tdcli.lua/wiki/channel_get_admins)
+- [channel_get_bots](https://github.com/rizaumami/tdcli.lua/wiki/channel_get_bots)
+- [channel_get_kicked](https://github.com/rizaumami/tdcli.lua/wiki/channel_get_kicked)
+- [channel_get_members](https://github.com/rizaumami/tdcli.lua/wiki/channel_get_members)
+- [channel_change_about](https://github.com/rizaumami/tdcli.lua/wiki/channel_change_about)
+- [channel_change_username](https://github.com/rizaumami/tdcli.lua/wiki/channel_change_username)
+- [channel_edit](https://github.com/rizaumami/tdcli.lua/wiki/channel_edit)
+- [chat_add_user](https://github.com/rizaumami/tdcli.lua/wiki/chat_add_user)
+- [chat_change_photo](https://github.com/rizaumami/tdcli.lua/wiki/chat_change_photo)
+- [chat_change_title](https://github.com/rizaumami/tdcli.lua/wiki/chat_change_title)
+- [chat_change_role](https://github.com/rizaumami/tdcli.lua/wiki/chat_change_role)
+- [chat_del_user](https://github.com/rizaumami/tdcli.lua/wiki/chat_del_user)
+- [chat_info](https://github.com/rizaumami/tdcli.lua/wiki/chat_info)
+- [chat_join](https://github.com/rizaumami/tdcli.lua/wiki/chat_join)
+- [chat_leave](https://github.com/rizaumami/tdcli.lua/wiki/chat_leave)
+- [chat_check_invite_link](https://github.com/rizaumami/tdcli.lua/wiki/chat_check_invite_link)
+- [chat_create_broadcast](https://github.com/rizaumami/tdcli.lua/wiki/chat_create_broadcast)
+- [chat_create_group](https://github.com/rizaumami/tdcli.lua/wiki/chat_create_group)
+- [chat_create_supergroup](https://github.com/rizaumami/tdcli.lua/wiki/chat_create_supergroup)
+- [chat_export_invite_link](https://github.com/rizaumami/tdcli.lua/wiki/chat_export_invite_link)
+- [chat_import_invite_link](https://github.com/rizaumami/tdcli.lua/wiki/chat_import_invite_link)
+- [contact_list](https://github.com/rizaumami/tdcli.lua/wiki/contact_list)
+- [contact_delete](https://github.com/rizaumami/tdcli.lua/wiki/contact_delete)
+- [delete_msg](https://github.com/rizaumami/tdcli.lua/wiki/delete_msg)
+- [dialog_list](https://github.com/rizaumami/tdcli.lua/wiki/dialog_list)
+- [fwd](https://github.com/rizaumami/tdcli.lua/wiki/fwd)
+- [get_message](https://github.com/rizaumami/tdcli.lua/wiki/get_message)
+- [group_upgrade](https://github.com/rizaumami/tdcli.lua/wiki/group_upgrade)
+- [history](https://github.com/rizaumami/tdcli.lua/wiki/history)
+- [mark_read](https://github.com/rizaumami/tdcli.lua/wiki/mark_read)
+- [msg](https://github.com/rizaumami/tdcli.lua/wiki/msg)
+- [mute](https://github.com/rizaumami/tdcli.lua/wiki/mute)
+- [pin_message](https://github.com/rizaumami/tdcli.lua/wiki/pin_message)
+- push_button
+- [resolve_username](https://github.com/rizaumami/tdcli.lua/wiki/resolve_username)
+- [reply](https://github.com/rizaumami/tdcli.lua/wiki/reply)
+- [reply_file](https://github.com/rizaumami/tdcli.lua/wiki/reply_file)
+- reply_fwd
+- [reply_location](https://github.com/rizaumami/tdcli.lua/wiki/reply_location)
+- [search](https://github.com/rizaumami/tdcli.lua/wiki/search)
+- [send_file](https://github.com/rizaumami/tdcli.lua/wiki/send_file)
+- [send_location](https://github.com/rizaumami/tdcli.lua/wiki/send_location)
+- [send_typing](https://github.com/rizaumami/tdcli.lua/wiki/send_typing)
+- [start_bot](https://github.com/rizaumami/tdcli.lua/wiki/start_bot)
+- [timer](https://github.com/rizaumami/tdcli.lua/wiki/timer)
+- [unblock_user](https://github.com/rizaumami/tdcli.lua/wiki/unblock_user)
+- [unmute](https://github.com/rizaumami/tdcli.lua/wiki/unmute)
