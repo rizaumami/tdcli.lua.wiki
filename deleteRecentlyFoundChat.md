@@ -1,2 +1,15 @@
 Deletes chat from the list of recently found chats.  
-* `chat_id` Identifier of the chat to delete.  
+
+```lua
+deleteRecentlyFoundChat(chat_id)
+```
+
+Option | Description
+-------|------------
+`chat_id` | Identifier of the chat to delete.  
+
+## Example
+
+```lua
+deleteRecentlyFoundChat(12345678)
+```

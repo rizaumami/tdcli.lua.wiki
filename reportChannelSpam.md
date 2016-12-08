@@ -1,4 +1,17 @@
 Reports some supergroup channel messages from a user as spam messages.  
-* `channel_id` Channel identifier.  
-* `user_id` User identifier.  
-* `message_ids` Identifiers of messages sent in the supergroup by the user, the list should be non-empty.  
+
+```lua
+reportChannelSpam(channel_id, user_id, message_ids)
+```
+
+Option | Description
+-------|------------
+`channel_id` | Channel identifier.  
+`user_id` | User identifier.  
+`message_ids` | Identifiers of messages sent in the supergroup by the user, the list should be non-empty.  
+
+## Example
+
+```lua
+reportChannelSpam(12345678, 133780085, {[0] = 212, 101, 666})
+```

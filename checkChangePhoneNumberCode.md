@@ -1,3 +1,17 @@
 Checks authentication code sent to change user's phone number.  
-Returns authStateOk on success.  
-* `code` Verification `code` from SMS, voice call or flash call.  
+
+```lua
+checkChangePhoneNumberCode(code)
+```
+
+Returns `authStateOk` on success.  
+
+Option | Description
+-------|------------
+`code` | Verification `code` from SMS, voice call or flash call.  
+
+## Example
+
+```lua
+checkChangePhoneNumberCode(8085)
+```

@@ -1,3 +1,17 @@
 Returns current privacy settings.  
-* `key` Privacy `key`  
+
+```lua
+getPrivacy(key)
+```
+
 key = UserStatus|ChatInvite  
+
+Option | Description
+-------|------------
+`key` | Privacy `key`  
+
+## Example
+
+```lua
+getPrivacy('ChatInvite')
+```

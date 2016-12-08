@@ -1,2 +1,17 @@
 Changes about information of logged in user.  
-* `about` New value of `userFull.about`, 0-255 characters.  
+
+```lua
+changeAbout(about)
+```
+
+The about text will be shown on user link preview (https://telegram.me/username).
+
+Option | Description
+-------|------------
+`about` | New value of `userFull.about`, 0-255 characters.  
+
+## Example
+
+```lua
+changeAbout('Whoami?')
+```

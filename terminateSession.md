@@ -1,2 +1,15 @@
 Terminates another session of logged in user.  
-* `session_id` Session identifier.  
+
+```lua
+terminateSession(session_id)
+```
+
+Option | Description
+-------|------------
+`session_id` | Session identifier.  
+
+## Example
+
+```lua
+terminateSession(session_id)
+```

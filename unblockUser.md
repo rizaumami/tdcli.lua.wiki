@@ -1,2 +1,15 @@
 Removes user from black list.  
-* `user_id` User identifier.  
+
+```lua
+unblockUser(user_id)
+```
+
+Option | Description
+-------|------------
+`user_id` | User identifier.  
+
+## Example
+
+```lua
+unblockUser(133780085)
+```

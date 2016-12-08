@@ -1,2 +1,16 @@
 Adds user to black list.  
-* `user_id` User identifier.  
+  
+```lua
+blockUser(user_id)
+```
+
+Option | Description
+-------|------------
+`user_id` | User identifier. 
+
+## Example
+Block user `133780085`.
+
+```lua
+blockUser(133780085)
+```

@@ -1,5 +1,19 @@
 Pins a message in a supergroup channel chat.  
+
+```lua
+pinChannelMessage(channel_id, message_id, disable_notification)
+```
+
 Needs editor privileges in the channel.  
-* `channel_id` Identifier of the channel.  
-* `message_id` Identifier of the new pinned message.  
-* `disable_notification` True, if there should be no notification about the pinned message.  
+
+Option | Description
+-------|------------
+`channel_id` | Identifier of the channel.  
+`message_id` | Identifier of the new pinned message.  
+`disable_notification` | `true`, if there should be no notification about the pinned message.  
+
+## Example
+
+```lua
+pinChannelMessage(12345678, 212, 0)
+```

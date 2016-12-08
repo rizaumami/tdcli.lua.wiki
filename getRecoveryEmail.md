@@ -1,2 +1,15 @@
 Returns set up recovery email.   
-* `password` Current user `password`  
+
+```lua
+getRecoveryEmail(password)
+```
+
+Option | Description
+-------|------------
+`password` | Current user `password`  
+
+## Example
+
+```lua
+getRecoveryEmail('my53cr37p455w0rd')
+```

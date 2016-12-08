@@ -1,3 +1,19 @@
 Stops file downloading.  
+
+```lua
+cancelDownloadFile(file_id)
+```
+
 If file already downloaded do nothing.  
-* `file_id` Identifier of file to cancel download.  
+
+Option | Description
+-------|------------
+`file_id` | Identifier of file to cancel download.  
+
+## Example
+
+Stop downloading file `212`.
+
+```lua
+cancelDownloadFile(212)
+```

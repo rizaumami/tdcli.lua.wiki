@@ -1,2 +1,15 @@
 Searches sticker set by its short name.  
-* `name` Name of the sticker set.  
+
+```lua
+searchStickerSet(name)
+``` 
+
+Option | Description
+-------|------------
+`name` | Name of the sticker set. 
+
+## Example
+
+```lua
+searchStickerSet('alisoftware')
+```

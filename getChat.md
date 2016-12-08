@@ -1,2 +1,15 @@
 Returns information about a chat by its identifier, offline request if current user is not a bot.  
-* `chat_id` Chat identifier.  
+
+```lua
+getChat(chat_id)
+```
+
+Option | Description
+-------|------------
+`chat_id` | Chat identifier.  
+
+## Example
+
+```lua
+getChat(12345678)
+```

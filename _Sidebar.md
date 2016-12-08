@@ -189,3 +189,10 @@
 - [x] [timer](https://github.com/rizaumami/tdcli.lua/wiki/timer)
 - [x] [unblock_user](https://github.com/rizaumami/tdcli.lua/wiki/unblock_user)
 - [x] [unmute](https://github.com/rizaumami/tdcli.lua/wiki/unmute)
+
+Option | Description
+-------|------------
+
+## Example
+```lua
+```

@@ -1,7 +1,22 @@
 Edits message content caption. 
+
+```lua
+editMessageCaption(chat_id, message_id, reply_markup, caption)
+```
+
 Non-bots can edit message in a limited period of time.  
 Returns edited message after edit is complete server side.  
-* `chat_id` Chat the message belongs to. 
-* `message_id` Identifier of the message. 
-* `reply_markup` Bots only. New message reply markup` 
-* `caption` New message content caption, 0-200 characters.  
+
+
+Option | Description
+-------|------------
+`chat_id` | Chat the message belongs to. 
+`message_id` | Identifier of the message. 
+`reply_markup` | Bots only. New message reply markup.  
+`caption` | New message content caption, 0-200 characters.  
+
+## Example
+
+```lua
+editMessageCaption(12345678, 212, nil, 'This is a caption')
+```

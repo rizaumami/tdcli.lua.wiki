@@ -1,5 +1,19 @@
 Gives or revokes right to invite new members to all current members of the channel.  
+
+```lua
+toggleChannelInvites(channel_id, anyone_can_invite)
+```
+
 Needs creator privileges in the channel.  
 Available only for supergroups.  
-* `channel_id` Identifier of the channel.  
-* `anyone_can_invite` New value of `anyone_can_invite`  
+
+Option | Description
+-------|------------
+`channel_id` | Identifier of the channel.  
+`anyone_can_invite` | New value of `anyone_can_invite`.  
+
+## Example
+
+```lua
+toggleChannelInvites(channel_id, anyone_can_invite)
+```

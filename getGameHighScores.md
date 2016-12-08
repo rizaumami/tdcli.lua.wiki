@@ -1,5 +1,18 @@
 Bots only.  
 Returns game high scores and some part of the score table around of the specified user in the game.  
-* `chat_id` Chat a message with the game belongs to.  
-* `message_id` Identifier of the message.  
-* `user_id` User identifier.  
+
+```lua
+getGameHighScores(chat_id, message_id, user_id)
+```
+
+Option | Description
+-------|------------
+`chat_id` | Chat a message with the game belongs to.  
+`message_id` | Identifier of the message.  
+`user_id` | User identifier.  
+
+## Example
+
+```lua
+getGameHighScores(12345678, 212, 133780085)
+```

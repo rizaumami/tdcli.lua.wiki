@@ -1,2 +1,15 @@
 Returns existing chat corresponding to the known channel.  
-* `channel_id` Channel identifier.  
+
+```lua
+createChannelChat(channel_id)
+```
+
+Option | Description
+-------|------------
+`channel_id` | Channel identifier.  
+
+## Example
+
+```lua
+createChannelChat(12345678)
+```
