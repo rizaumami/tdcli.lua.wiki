@@ -11,6 +11,8 @@ Option | Description
 
 ## Example
 
+Returns information about message `212`.
+
 ```lua
-getMessage(12345678, 212)
+getMessage(1234567890, 212)
 ```

@@ -14,8 +14,8 @@ Option | Description
 
 ## Example
 
-Change phone number to `621234567890` (`+62` is country code) which is not currently logged in account phone number. Do not allow flash call, only send code via SMS or telegram message.
+Change phone number to `62123456789090` (`+62` is country code) which is not currently logged in account phone number. Do not allow flash call, only send code via SMS or telegram message.
 
 ```lua
-changePhoneNumber(621234567890, 0, 0)
+changePhoneNumber(62123456789090, 0, 0)
 ```

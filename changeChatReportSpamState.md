@@ -1,7 +1,7 @@
 Reports chat as a spam chat or as not a spam chat.  
 
 ```lua
-getChatReportSpamState(chat_id)
+changeChatReportSpamState(chat_id, is_spam_chat)
 ```
 
 Can be used only if `ChatReportSpamState.can_report_spam` is `true`.  
@@ -14,6 +14,14 @@ Option | Description
 
 ## Example
 
+* Reports `1234567890` as a spam chat.
+
 ```lua
-getChatReportSpamState(12345678)
+changeChatReportSpamState(1234567890, 1)
+```
+
+* Reports `1234567890` as not a spam chat.
+
+```lua
+changeChatReportSpamState(1234567890, 0)
 ```

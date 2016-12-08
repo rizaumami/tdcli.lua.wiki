@@ -10,10 +10,11 @@ Only writable options can be set.
 Option | Description
 -------|------------
 `name` | Name of the option.  
+`option` | Represents value of an option; `Boolean`, `Empty`, `Integer`, and `String`.
 `value` | New `value` of the option.  
 
 ## Example
 
 ```lua
-setOption(name, option, value)
+setOption('network_unreachable', 'Boolean', 1)
 ```

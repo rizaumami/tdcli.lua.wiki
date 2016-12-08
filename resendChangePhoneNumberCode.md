@@ -6,9 +6,3 @@ resendChangePhoneNumberCode()
 
 Works only if in previously received `authStateWaitCode` `next_code_type` was not null.  
 Returns `authStateWaitCode` on success.  
-
-## Example
-
-```lua
-resendChangePhoneNumberCode()
-```

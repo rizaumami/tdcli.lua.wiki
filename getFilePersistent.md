@@ -10,6 +10,8 @@ Option | Description
 
 ## Example
 
+returns information about file `BQADBQADjwADZ26TC2i5-hRlsL9LAg`.
+
 ```lua
-getFilePersistent(persistent_file_id)
+getFilePersistent('BQADBQADjwADZ26TC2i5-hRlsL9LAg')
 ```

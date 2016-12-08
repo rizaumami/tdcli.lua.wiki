@@ -15,5 +15,5 @@ Option | Description
 ## Example
 
 ```lua
-deleteChatReplyMarkup(12345678, 212)
+deleteChatReplyMarkup(1234567890, 212)
 ```

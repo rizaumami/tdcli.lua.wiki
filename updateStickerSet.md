@@ -15,5 +15,5 @@ Option | Description
 ## Example
 
 ```lua
-updateStickerSet(set_id, is_installed, is_enabled)
+updateStickerSet(1842540969984001, 0, 0)
 ```

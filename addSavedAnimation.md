@@ -13,5 +13,7 @@ Option | Description
 `animation` | Animation file to add. Only known to server `animation`s (i. e. successfully sent via message) can be added to the list.  
 
 ## Example
+
 ```lua
+addSavedAnimation(id)
 ```

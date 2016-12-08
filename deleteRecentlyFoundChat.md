@@ -11,5 +11,5 @@ Option | Description
 ## Example
 
 ```lua
-deleteRecentlyFoundChat(12345678)
+deleteRecentlyFoundChat(1234567890)
 ```

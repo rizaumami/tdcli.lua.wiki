@@ -18,6 +18,20 @@ Option | Description
 
 ## Example
 
+* Send HTML formatted text message.
+
 ```lua
-sendMessage(12345678, 0, 0, 'This is my message', 1, 'html')
+sendMessage(1234567890, 0, 0, '<b>bold</b>\n<i>italic</i>\n<code>monospace</code>', 1, 'html')
+```
+
+* Send Markdown formatted text message.
+
+```lua
+sendMessage(1234567890, 0, 0, '*bold*\n_italic_\n`monospace`', 1, 'md')
+```
+
+* Reply message.
+
+```lua
+sendMessage(1234567890, 17, 0, 'Replied this message', 1, 'md')
 ```

@@ -11,6 +11,8 @@ Option | Description
 
 ## Example
 
+Create "_Pos Ronda_" group and add `133780085` and `81680085` as its members.
+
 ```lua
-createNewGroupChat(user_ids, title)
+createNewGroupChat({[0] = 133780085, 81680085}, title)
 ```

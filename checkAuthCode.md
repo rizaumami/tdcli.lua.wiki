@@ -3,6 +3,7 @@ Checks authentication code.
 ```lua
 checkAuthCode(code, first_name, last_name)
 ```
+
 Works only when `authGetState` returns `authStateWaitCode`.  
 Returns `authStateWaitPassword` or `authStateOk` on success.  
 

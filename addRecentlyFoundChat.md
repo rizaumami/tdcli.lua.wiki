@@ -13,8 +13,8 @@ Option | Description
 
 ## Example
 
-Adds `12345678` to the list of recently found chats.
+Adds `1234567890` to the list of recently found chats.
 
 ```lua
-addRecentlyFoundChat(12345678)
+addRecentlyFoundChat(1234567890)
 ```

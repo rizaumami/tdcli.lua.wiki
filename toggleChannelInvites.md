@@ -14,6 +14,14 @@ Option | Description
 
 ## Example
 
+* Gives right to invite new members to all current members of the channel.  
+
 ```lua
-toggleChannelInvites(channel_id, anyone_can_invite)
+toggleChannelInvites(1234567890, 1)
+```
+
+* Revokes right to invite new members to all current members of the channel.  
+
+```lua
+toggleChannelInvites(1234567890, 0)
 ```

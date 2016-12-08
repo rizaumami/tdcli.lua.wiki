@@ -17,6 +17,8 @@ Option | Description
 
 ## Example
 
+Change `1234567890` title to "_My New Chat Title_".
+
 ```lua
-changeChatTitle(12345678, 'My New Chat Title')
+changeChatTitle(1234567890, 'My New Chat Title')
 ```

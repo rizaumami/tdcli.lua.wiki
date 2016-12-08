@@ -14,5 +14,5 @@ Option | Description
 ## Example
 
 ```lua
-importContacts(621234567890, 'Si', 'Anu', 133780085)
+importContacts(62123456789090, 'Si', 'Anu', 133780085)
 ```

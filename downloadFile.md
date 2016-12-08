@@ -14,5 +14,5 @@ Option | Description
 ## Example
 
 ```lua
-downloadFile(file_id)
+downloadFile(17)
 ```

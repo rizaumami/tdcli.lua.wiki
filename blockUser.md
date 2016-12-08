@@ -9,6 +9,7 @@ Option | Description
 `user_id` | User identifier. 
 
 ## Example
+
 Block user `133780085`.
 
 ```lua

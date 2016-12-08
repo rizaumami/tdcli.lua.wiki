@@ -12,5 +12,5 @@ Option | Description
 ## Example
 
 ```lua
-changeChatDraftMessage(12345678, 0, 'text', 1, 0, 'html')
+changeChatDraftMessage(1234567890, 0, '<b>bold text</b>', 1, 0, 'html')
 ```

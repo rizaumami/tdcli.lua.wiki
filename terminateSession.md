@@ -11,5 +11,5 @@ Option | Description
 ## Example
 
 ```lua
-terminateSession(session_id)
+terminateSession(628914081718079503)
 ```

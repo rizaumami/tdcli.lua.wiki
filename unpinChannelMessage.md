@@ -12,6 +12,8 @@ Option | Description
 
 ## Example
 
+Pin message on channel `1234567890`.
+
 ```lua
-unpinChannelMessage(12345678)
+unpinChannelMessage(1234567890)
 ```

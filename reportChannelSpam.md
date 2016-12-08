@@ -13,5 +13,5 @@ Option | Description
 ## Example
 
 ```lua
-reportChannelSpam(12345678, 133780085, {[0] = 212, 101, 666})
+reportChannelSpam(1234567890, 133780085, {[0] = 212, 101, 666})
 ```

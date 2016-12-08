@@ -12,5 +12,5 @@ Option | Description
 ## Example
 
 ```lua
-openMessageContent(12345678, 212)
+openMessageContent(1234567890, 212)
 ```

@@ -14,5 +14,9 @@ Option | Description
 ## Example
 
 ```lua
-viewMessages(12345678, {[0] = 212, 101, 666})
+viewMessages(1234567890, {[0] = 212})
+```
+
+```lua
+viewMessages(1234567890, {[0] = 212, 101, 666})
 ```

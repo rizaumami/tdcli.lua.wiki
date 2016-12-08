@@ -13,6 +13,14 @@ Option | Description
 
 ## Example
 
+* Gives all members of the group editor rights. 
+
 ```lua
-toggleGroupEditors(group_id, anyone_can_edit)
+toggleGroupEditors(1234567890, 1)
+```
+
+* Revokes all members of the group editor rights. 
+
+```lua
+toggleGroupEditors(1234567890, 0)
 ```

@@ -13,5 +13,5 @@ Option | Description
 ## Example
 
 ```lua
-getOption(name)
+getOption('network_unreachable')
 ```

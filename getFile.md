@@ -10,6 +10,8 @@ Option | Description
 
 ## Example
 
+Returns information about file `212`.
+
 ```lua
-getFile(file_id)
+getFile(212)
 ```

@@ -11,5 +11,5 @@ Option | Description
 ## Example
 
 ```lua
-getChannel(12345678)
+getChannel(1234567890)
 ```

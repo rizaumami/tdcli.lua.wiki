@@ -16,15 +16,8 @@ Option | Description
 
 ## Example
 
-Invite `11111111`, `22222222`, and `33333333` to `12345678` chat.
+Invite `11111111`, `22222222`, and `33333333` to chat `1234567890`.
 
 ```lua
-addChatMembers(12345678, {[0] = 11111111, 22222222, 33333333})
-```
-
-Option | Description
--------|------------
-
-## Example
-```lua
+addChatMembers(1234567890, {[0] = 11111111, 22222222, 33333333})
 ```

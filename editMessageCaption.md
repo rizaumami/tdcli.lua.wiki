@@ -18,5 +18,5 @@ Option | Description
 ## Example
 
 ```lua
-editMessageCaption(12345678, 212, nil, 'This is a caption')
+editMessageCaption(1234567890, 212, nil, 'This is a caption')
 ```

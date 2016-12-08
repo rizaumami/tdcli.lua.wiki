@@ -20,5 +20,5 @@ Option | Description
 ## Example
 
 ```lua
-getChatHistory(chat_id, from_message_id, offset, limit)
+getChatHistory(1234567890, 0, 0, 17)
 ```

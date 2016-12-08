@@ -14,5 +14,5 @@ Option | Description
 ## Example
 
 ```lua
-exportChatInviteLink(12345678)
+exportChatInviteLink(1234567890)
 ```

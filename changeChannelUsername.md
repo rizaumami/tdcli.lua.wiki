@@ -13,13 +13,13 @@ Option | Description
 
 ## Example
 
-* Change channel `12345678` username to `foulchan`.  
+* Change channel `1234567890` username to `foulchan`.  
 
 ```lua
 changeChannelUsername(channel_id, 'foulchan')
 ```
 
-* Remove channel `12345678` username.  
+* Remove channel `1234567890` username.  
 
 ```lua
 changeChannelUsername(channel_id, '')

@@ -12,5 +12,5 @@ Option | Description
 ## Example
 
 ```lua
-getChatMember(12345678, 133780085)
+getChatMember(1234567890, 133780085)
 ```

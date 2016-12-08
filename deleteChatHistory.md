@@ -13,6 +13,8 @@ Option | Description
 
 ## Example
 
+Deletes all messages in the `1234567890` chat, and removed `1234567890` from the chat list.
+
 ```lua
-deleteChatHistory(12345678, 1)
+deleteChatHistory(1234567890, 1)
 ```

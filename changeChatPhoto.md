@@ -1,4 +1,5 @@
-Changes chat photo.  
+Changes chat photo. 
+ 
 ```lua
 changeChatPhoto(chat_id, file)
 ```
@@ -11,9 +12,10 @@ There will be update about change of the photo on success. Otherwise error will 
 Option | Description
 -------|------------
 `chat_id` | Chat identifier.  
-`photo` | New chat `photo`. You can use zero InputFileId to delete `photo`. Files accessible only by HTTP URL are not acceptable.  
+`photo` | New chat `photo`. You can use zero `InputFileId` to delete `photo`. Files accessible only by HTTP URL are not acceptable.  
 
 ## Example
+
 ```lua
-changeChatPhoto(chat_id, file)
+changeChatPhoto(1234567890, '/tmp/foto.jpg')
 ```

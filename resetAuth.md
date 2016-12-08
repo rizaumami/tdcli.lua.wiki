@@ -17,10 +17,10 @@ If `force` == `true` then succeeds almost immediately without cleaning anything 
 Soft log out from currently logged in user.  
 
 ```lua
-resetAuth()
+resetAuth(0)
 ```
 Log out from currently logged in user and delete all of its local data.  
 
 ```lua
-resetAuth(force)
+resetAuth(1)
 ```

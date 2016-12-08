@@ -14,6 +14,14 @@ Option | Description
 
 ## Example
 
+* Enables sender signature on sent messages in the channel.  
+
 ```lua
-toggleChannelInvites(12345678, 1)
+toggleChannelInvites(1234567890, 1)
+```
+
+* Disables sender signature on sent messages in the channel.  
+
+```lua
+toggleChannelInvites(1234567890, 0)
 ```

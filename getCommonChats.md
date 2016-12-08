@@ -14,6 +14,8 @@ Option | Description
 
 ## Example
 
+List 20 common chats with `133780085`.
+
 ```lua
 getCommonChats(133780085, 0, 20)
 ```

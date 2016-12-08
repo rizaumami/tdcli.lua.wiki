@@ -17,5 +17,5 @@ Option | Description
 ## Example
 
 ```lua
-editMessageText(12345678, 0, nil, 'text', 1, 'html')
+editMessageText(1234567890, 0, nil, 'text', 1, 'html')
 ```

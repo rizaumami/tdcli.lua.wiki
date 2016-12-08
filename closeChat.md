@@ -13,5 +13,5 @@ Option | Description
 ## Example
 
 ```lua
-closeChat(12345678)
+closeChat(1234567890)
 ```

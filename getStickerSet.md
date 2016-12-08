@@ -11,5 +11,5 @@ Option | Description
 ## Example
 
 ```lua
-getStickerSet(set_id)
+getStickerSet(643524467607207939)
 ```

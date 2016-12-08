@@ -13,6 +13,8 @@ Option | Description
 
 ## Example
 
+Changes information about the channel `1234567890` to "_My channel, my rules!_".
+
 ```lua
-changeChannelAbout(12345678, 'My channel, my rules!')
+changeChannelAbout(1234567890, 'My channel, my rules!')
 ```

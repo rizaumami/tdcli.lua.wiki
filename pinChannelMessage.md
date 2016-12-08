@@ -15,5 +15,5 @@ Option | Description
 ## Example
 
 ```lua
-pinChannelMessage(12345678, 212, 0)
+pinChannelMessage(1234567890, 212, 0)
 ```

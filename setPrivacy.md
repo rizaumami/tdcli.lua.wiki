@@ -4,13 +4,10 @@ Changes privacy settings.
 setPrivacy(key, rules, user_ids)
 ```
 
-key = UserStatus|ChatInvite  
-rules = AllowAll|AllowContacts|AllowUsers(user_ids)|DisallowAll|DisallowContacts|DisallowUsers(user_ids)  
-
 Option | Description
 -------|------------
-`key` | Privacy `key`  
-`rules` | New privacy `rules`  
+`key` | Privacy `key`: `UserStatus` and `ChatInvite`.
+`rules` | New privacy `rules`: `AllowAll`, `AllowContacts`, `AllowUsers` (`user_ids`), `DisallowAll`, `DisallowContacts`, and `DisallowUsers` (`user_ids`).    
 
 ## Example
 

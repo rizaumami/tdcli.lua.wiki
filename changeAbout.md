@@ -12,6 +12,8 @@ Option | Description
 
 ## Example
 
+Changes about information of logged in user to "_Whoami?_"
+
 ```lua
 changeAbout('Whoami?')
 ```

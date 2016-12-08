@@ -15,5 +15,5 @@ Option | Description
 ## Example
 
 ```lua
-getChats(offset_order, offset_chat_id, limit)
+getChats(9223372036854775807, 0, 20)
 ```

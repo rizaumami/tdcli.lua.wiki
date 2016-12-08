@@ -10,6 +10,8 @@ Option | Description
 
 ## Example
 
+Returns information about group `1234567890`.
+
 ```lua
-getGroup(12345678)
+getGroup(1234567890)
 ```

@@ -11,5 +11,5 @@ Option | Description
 ## Example
 
 ```lua
-migrateGroupChatToChannelChat(12345678)
+migrateGroupChatToChannelChat(1234567890)
 ```

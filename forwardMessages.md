@@ -20,5 +20,9 @@ Option | Description
 ## Example
 
 ```lua
-forwardMessages(12345678, 567898765, {[0] = 212}, 0)
+forwardMessages(1234567890, 567898765, {[0] = 212}, 0)
+```
+
+```lua
+forwardMessages(1234567890, 567898765, {[0] = 17, 8, 45}, 0)
 ```

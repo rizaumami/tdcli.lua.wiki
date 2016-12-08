@@ -15,6 +15,8 @@ Option | Description
 
 ## Example
 
+Deletes channel `1234567890`.
+
 ```lua
-deleteChannel(12345678)
+deleteChannel(1234567890)
 ```

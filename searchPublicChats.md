@@ -1,7 +1,7 @@
 Searches public chats by prefix of their username.  
 
 ```lua
-searchPublicChat(username)
+searchPublicChats(username_prefix)
 ```
 
 Currently only private and channel (including supergroup) chats can be public.  
@@ -16,5 +16,5 @@ Option | Description
 ## Example
 
 ```lua
-searchPublicChat('pegelinux')
+searchPublicChats('pegelinux')
 ```

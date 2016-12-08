@@ -14,5 +14,5 @@ Option | Description
 ## Example
 
 ```lua
-getGameHighScores(12345678, 212, 133780085)
+getGameHighScores(1234567890, 212, 133780085)
 ```

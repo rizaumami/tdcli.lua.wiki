@@ -15,5 +15,5 @@ Option | Description
 ## Example
 
 ```lua
-checkAuthBotToken('12345678:ABCDEFGHIJKLMNOPQRSTUVWYXYZ')
+checkAuthBotToken('1234567890:ABCDEFGHIJKLMNOPQRSTUVWYXYZ')
 ```

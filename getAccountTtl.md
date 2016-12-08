@@ -3,9 +3,3 @@ Returns period of inactivity, after which the account of currently logged in use
 ```lua
 getAccountTtl()
 ```
-
-## Example
-
-```lua
-getAccountTtl()
-```

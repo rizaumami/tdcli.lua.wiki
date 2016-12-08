@@ -11,5 +11,5 @@ Option | Description
 ## Example
 
 ```lua
-getChatReportSpamState(12345678)
+getChatReportSpamState(1234567890)
 ```

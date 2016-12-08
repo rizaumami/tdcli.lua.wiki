@@ -11,5 +11,5 @@ Option | Description
 ## Example
 
 ```lua
-deleteSavedAnimation(animation)
+deleteSavedAnimation(43)
 ```

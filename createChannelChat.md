@@ -11,5 +11,5 @@ Option | Description
 ## Example
 
 ```lua
-createChannelChat(12345678)
+createChannelChat(1234567890)
 ```
