@@ -40,8 +40,9 @@ function tdcli_update_callback(data)
     vardump(msg)
     
     if msg.content_.ID == "MessageText" then
+      -- put a function here
       if input == "pang" then
-        tdcli.
+        tdcli.getActiveSessions()  
       elseif input == "peng" then
         tdcli.
       elseif input == "ping" then
@@ -55,7 +56,7 @@ function tdcli_update_callback(data)
         tdcli.
       elseif input:match('^tes') then
         local text = input:gsub('tes', '')
-        tdcli.
+        tdcli.sendMessage(chat_id, 0, 0, '<b>' .. text .. '</b>', 1, 'html')
       elseif input:match('^tis') then
         local text = input:gsub('tis', '')
         tdcli.
