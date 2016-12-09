@@ -33,7 +33,7 @@ function tdcli_update_callback(data)
   
   if (data.ID == "UpdateNewMessage") then
     local msg = data.message_
-    local text = msg.content_.text_
+    local input = msg.content_.text_
     local chat_id = msg.chat_id_
     local user_id = msg.sender_user_id_
     
