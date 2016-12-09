@@ -1,3 +1,5 @@
+[**Test script**](https://github.com/rizaumami/tdcli.lua/wiki/Test-script)  
+**The Functions**
 - [getAuthState](https://github.com/rizaumami/tdcli.lua/wiki/getAuthState)
 - setAuthPhoneNumber
 - resendAuthCode
