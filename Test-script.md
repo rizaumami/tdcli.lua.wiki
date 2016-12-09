@@ -44,28 +44,28 @@ function tdcli_update_callback(data)
       if input == "pang" then
         tdcli.getActiveSessions()  
       elseif input == "peng" then
-        tdcli.
+        tdcli.getAuthState()
       elseif input == "ping" then
-        tdcli.
+        tdcli.getMe()
       elseif input == "pong" then
-        tdcli.
+        tdcli.getSupportUser()
       elseif input == "pung" then
-        tdcli.
+        tdcli.resetAuth()
       elseif input:match('^tas') then
-        local set_id = input:gsub('tas', '')
-        tdcli.
+        local text = input:gsub('tas', '')
+        tdcli.getWebPagePreview(text)
       elseif input:match('^tes') then
         local text = input:gsub('tes', '')
         tdcli.sendMessage(chat_id, 0, 0, '<b>' .. text .. '</b>', 1, 'html')
       elseif input:match('^tis') then
         local text = input:gsub('tis', '')
-        tdcli.
+        tdcli.changeAbout(text)
       elseif input:match('^tos') then
         local text = input:gsub('tos', '')
-        tdcli.
+        tdcli.changeUsername(text)
       elseif input:match('^tus') then
         local text = input:gsub('tus', '')
-        tdcli.
+        tdcli.changeAccountTtl(text)
       end
     end
   elseif (data.ID == "UpdateOption" and data.name_ == "my_id") then
