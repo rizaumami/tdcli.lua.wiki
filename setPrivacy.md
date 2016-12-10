@@ -17,10 +17,10 @@ Option | Description
 setPrivacy('ChatInvite', 'AllowAll', nil, {[0] = 133780085})
 ```
 
-* Disallow everybody, except user `133780085`, to see login status.
+* Disallow everybody, except user `133780085` and `133761745`, to see login status.
 
 ```lua
-setPrivacy('UserStatus', 'DisallowAll', {[0] = 133780085}, nil)
+setPrivacy('UserStatus', 'DisallowAll', {[0] = 133780085, 133761745}, nil)
 ```
 
 * Only allow user in contact list to invite into a group chat.
