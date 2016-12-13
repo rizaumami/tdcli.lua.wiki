@@ -15,8 +15,8 @@ Option | Description
 `from_background` | Pass `true`, if the message is sent from background.  
 `reply_markup` | Bots only. Markup for replying to message.  
 `text` | Text to send.
-`disable_web_page_preview` | Pass `true` to disable rich preview for link in the message text.
-`clear_draft | Pass `true` if chat draft message should be deleted.
+`disable_web_page_preview` | Pass `true` to disable rich preview for link in the message text.  
+`clear_draft` | Pass `true` if chat draft message should be deleted.
 `entities` | Bold, Italic, Code, Pre, PreCode and `TextUrl` entities contained in the text. Non-bot users can't use `TextUrl` entities. Can't be used with non-null `parse_mode`.
 `parse_mode` | Text parse mode, nullable. Can't be used along with enitities.
 
