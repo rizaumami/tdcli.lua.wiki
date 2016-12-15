@@ -127,13 +127,13 @@
 - [getWallpapers](https://github.com/rizaumami/tdcli.lua/wiki/getWallpapers)
 - registerDevice
 - [getDeviceTokens](https://github.com/rizaumami/tdcli.lua/wiki/getDeviceTokens)
-- setPrivacy
+- [setPrivacy](https://github.com/rizaumami/tdcli.lua/wiki/setPrivacy)
 - [getPrivacy](https://github.com/rizaumami/tdcli.lua/wiki/getPrivacy)
 - [getOption](https://github.com/rizaumami/tdcli.lua/wiki/getOption)
 - [setOption](https://github.com/rizaumami/tdcli.lua/wiki/setOption)
 - [changeAccountTtl](https://github.com/rizaumami/tdcli.lua/wiki/changeAccountTtl)
 - [getAccountTtl](https://github.com/rizaumami/tdcli.lua/wiki/getAccountTtl)
-- deleteAccount
+- [deleteAccount](https://github.com/rizaumami/tdcli.lua/wiki/deleteAccount)
 - [getChatReportSpamState](https://github.com/rizaumami/tdcli.lua/wiki/getChatReportSpamState)
 - [changeChatReportSpamState](https://github.com/rizaumami/tdcli.lua/wiki/changeChatReportSpamState)
 - setBotUpdatesStatus
