@@ -22,6 +22,7 @@
 - [getGroupFull](https://github.com/rizaumami/tdcli.lua/wiki/getGroupFull)
 - [getChannel](https://github.com/rizaumami/tdcli.lua/wiki/getChannel)
 - [getChannelFull](https://github.com/rizaumami/tdcli.lua/wiki/getChannelFull)
+- getSecretChat
 - [getChat](https://github.com/rizaumami/tdcli.lua/wiki/getChat)
 - [getMessage](https://github.com/rizaumami/tdcli.lua/wiki/getMessage)
 - [getMessages](https://github.com/rizaumami/tdcli.lua/wiki/getMessages)
@@ -42,7 +43,9 @@
 - [sendBotStartMessage](https://github.com/rizaumami/tdcli.lua/wiki/sendBotStartMessage)
 - sendInlineQueryResultMessage
 - [forwardMessages](https://github.com/rizaumami/tdcli.lua/wiki/forwardMessages)
+- sendChatSetTtlMessage
 - [deleteMessages](https://github.com/rizaumami/tdcli.lua/wiki/deleteMessages)
+- [deleteMessagesFromUser](https://github.com/rizaumami/tdcli.lua/wiki/deleteMessagesFromUser)
 - [editMessageText](https://github.com/rizaumami/tdcli.lua/wiki/editMessageText)
 - [editMessageCaption](https://github.com/rizaumami/tdcli.lua/wiki/editMessageCaption)
 - editMessageReplyMarkup
@@ -59,6 +62,7 @@
 - getInlineGameHighScores
 - deleteChatReplyMarkup
 - [sendChatAction](https://github.com/rizaumami/tdcli.lua/wiki/sendChatAction)
+- sendChatScreenshotTakenNotification
 - [openChat](https://github.com/rizaumami/tdcli.lua/wiki/openChat)
 - [closeChat](https://github.com/rizaumami/tdcli.lua/wiki/closeChat)
 - [viewMessages](https://github.com/rizaumami/tdcli.lua/wiki/viewMessages)
@@ -80,6 +84,8 @@
 - [getChatMember](https://github.com/rizaumami/tdcli.lua/wiki/getChatMember)
 - [downloadFile](https://github.com/rizaumami/tdcli.lua/wiki/downloadFile)
 - [cancelDownloadFile](https://github.com/rizaumami/tdcli.lua/wiki/cancelDownloadFile)
+- setFileGenerationProgress
+- finishFileGeneration
 - [exportChatInviteLink](https://github.com/rizaumami/tdcli.lua/wiki/exportChatInviteLink)
 - [checkChatInviteLink](https://github.com/rizaumami/tdcli.lua/wiki/checkChatInviteLink)
 - [importChatInviteLink](https://github.com/rizaumami/tdcli.lua/wiki/importChatInviteLink)
@@ -92,9 +98,19 @@
 - [getUserProfilePhotos](https://github.com/rizaumami/tdcli.lua/wiki/getUserProfilePhotos)
 - [getStickers](https://github.com/rizaumami/tdcli.lua/wiki/getStickers)
 - [getStickerSets](https://github.com/rizaumami/tdcli.lua/wiki/getStickerSets)
+- [getArchivedStickerSets](https://github.com/rizaumami/tdcli.lua/wiki/getArchivedStickerSets)
+- [getTrendingStickerSets](https://github.com/rizaumami/tdcli.lua/wiki/getTrendingStickerSets)
+- getAttachedStickerSets
 - [getStickerSet](https://github.com/rizaumami/tdcli.lua/wiki/getStickerSet)
 - [searchStickerSet](https://github.com/rizaumami/tdcli.lua/wiki/searchStickerSet)
-- updateStickerSet
+- [updateStickerSet](https://github.com/rizaumami/tdcli.lua/wiki/updateStickerSet)
+- viewTrendingStickerSets
+- reorderStickerSets
+- [getRecentStickers](https://github.com/rizaumami/tdcli.lua/wiki/getRecentStickers)
+- [addRecentSticker](https://github.com/rizaumami/tdcli.lua/wiki/addRecentSticker)
+- [deleteRecentSticker](https://github.com/rizaumami/tdcli.lua/wiki/deleteRecentSticker)
+- [clearRecentStickers](https://github.com/rizaumami/tdcli.lua/wiki/clearRecentStickers)
+- [getStickerEmojis](https://github.com/rizaumami/tdcli.lua/wiki/getStickerEmojis)
 - [getSavedAnimations](https://github.com/rizaumami/tdcli.lua/wiki/getSavedAnimations)
 - [addSavedAnimation](https://github.com/rizaumami/tdcli.lua/wiki/addSavedAnimation)
 - [deleteSavedAnimation](https://github.com/rizaumami/tdcli.lua/wiki/deleteSavedAnimation)
@@ -102,8 +118,9 @@
 - [getWebPagePreview](https://github.com/rizaumami/tdcli.lua/wiki/getWebPagePreview)
 - [getNotificationSettings](https://github.com/rizaumami/tdcli.lua/wiki/getNotificationSettings)
 - [setNotificationSettings](https://github.com/rizaumami/tdcli.lua/wiki/setNotificationSettings)
+- resetAllNotificationSettings
 - [setProfilePhoto](https://github.com/rizaumami/tdcli.lua/wiki/setProfilePhoto)
-- deleteProfilePhoto
+- [deleteProfilePhoto](https://github.com/rizaumami/tdcli.lua/wiki/deleteProfilePhoto)
 - [changeName](https://github.com/rizaumami/tdcli.lua/wiki/changeName)
 - [changeAbout](https://github.com/rizaumami/tdcli.lua/wiki/changeAbout)
 - [changeUsername](https://github.com/rizaumami/tdcli.lua/wiki/changeUsername)
@@ -111,8 +128,8 @@
 - resendChangePhoneNumberCode
 - checkChangePhoneNumberCode
 - [getActiveSessions](https://github.com/rizaumami/tdcli.lua/wiki/getActiveSessions)
-- terminateSession
-- terminateAllOtherSessions
+- [terminateSession](https://github.com/rizaumami/tdcli.lua/wiki/terminateSession)
+- [terminateAllOtherSessions](https://github.com/rizaumami/tdcli.lua/wiki/terminateAllOtherSessions)
 - [toggleGroupEditors](https://github.com/rizaumami/tdcli.lua/wiki/toggleGroupEditors)
 - [changeChannelUsername](https://github.com/rizaumami/tdcli.lua/wiki/changeChannelUsername)
 - [toggleChannelInvites](https://github.com/rizaumami/tdcli.lua/wiki/toggleChannelInvites)
@@ -123,6 +140,8 @@
 - [reportChannelSpam](https://github.com/rizaumami/tdcli.lua/wiki/reportChannelSpam)
 - [getChannelMembers](https://github.com/rizaumami/tdcli.lua/wiki/getChannelMembers)
 - [deleteChannel](https://github.com/rizaumami/tdcli.lua/wiki/deleteChannel)
+- [getCreatedPublicChannels](https://github.com/rizaumami/tdcli.lua/wiki/getCreatedPublicChannels)
+- closeSecretChat
 - [getSupportUser](https://github.com/rizaumami/tdcli.lua/wiki/getSupportUser)
 - [getWallpapers](https://github.com/rizaumami/tdcli.lua/wiki/getWallpapers)
 - registerDevice
@@ -151,4 +170,3 @@
 - [sendContact](https://github.com/rizaumami/tdcli.lua/wiki/sendContact)
 - [sendGame](https://github.com/rizaumami/tdcli.lua/wiki/sendGame)
 - [sendForwarded](https://github.com/rizaumami/tdcli.lua/wiki/sendForwarded)
-
