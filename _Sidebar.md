@@ -146,7 +146,7 @@
 - [sendSticker](https://github.com/rizaumami/tdcli.lua/wiki/sendSticker)
 - [sendVideo](https://github.com/rizaumami/tdcli.lua/wiki/sendVideo)
 - [sendVoice](https://github.com/rizaumami/tdcli.lua/wiki/sendVoice)
-- [sendLocation](https://github.com/rizaumami/tdcli.lua/wiki/sendVoice)
+- [sendLocation](https://github.com/rizaumami/tdcli.lua/wiki/sendLocation)
 - [sendVenue](https://github.com/rizaumami/tdcli.lua/wiki/sendVenue)
 - [sendContact](https://github.com/rizaumami/tdcli.lua/wiki/sendContact)
 - [sendGame](https://github.com/rizaumami/tdcli.lua/wiki/sendGame)
