@@ -23,17 +23,17 @@ Option | Description
 * Send audio message from a message with `id` 212.
 
 ```lua
-sendAudio(chat_id, 0, 0, 1, nil, 212)
+sendAudio(1234567890, 0, 0, 1, nil, 212)
 ```
 
 * Send audio message from a local file.
 
 ```lua
-sendAudio(chat_id, 0, 0, 1, nil, '/tmp/music.mp3')
+sendAudio(1234567890, 0, 0, 1, nil, '/tmp/music.mp3')
 ```
 
 * Send audio message by its `persistent_id`.
 
 ```lua
-sendAudio(chat_id, 0, 0, 1, nil, 'BQADBQADugIAAlACfAHYo-ndqs6ZVAI', nil, nil, nil, 'T-Ara')
+sendAudio(1234567890, 0, 0, 1, nil, 'BQADBQADugIAAlACfAHYo-ndqs6ZVAI', nil, nil, nil, 'T-Ara')
 ```
