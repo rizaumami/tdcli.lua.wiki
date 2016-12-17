@@ -17,5 +17,5 @@ Option | Description
 ## Example
 
 ```lua
-sendLocation(chat_id, 0, 0, 1, nil, -7.88393, 112.524)
+sendLocation(1234567890, 0, 0, 1, nil, -7.88393, 112.524)
 ```
