@@ -18,14 +18,14 @@ Option | Description
 
 ## Example
 
-* Send voice message from a message with `id` 212.
+* Send voice message from a message with `id` `212`.
 
 ```lua
-sendVoice(chat_id, 0, 0, 1, nil, 212, nil, nil, 'The voice.')
+sendVoice(1234567890, 0, 0, 1, nil, 212, nil, nil, 'The voice.')
 ```
 
 * Send voice message by its `persistent_id`.
 
 ```lua
-sendVoice(chat_id, 0, 0, 1, nil, 'AwADBQADAgAD89svB5Wbwx4qKGi9Ag')
+sendVoice(1234567890, 0, 0, 1, nil, 'AwADBQADAgAD89svB5Wbwx4qKGi9Ag')
 ```
