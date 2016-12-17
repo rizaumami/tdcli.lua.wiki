@@ -19,11 +19,11 @@ Option | Description
 * Send sticker message from a message with `id` 212.
 
 ```lua
-sendSticker(chat_id, 0, 0, 1, nil, 212)
+sendSticker(1234567890, 0, 0, 1, nil, 212)
 ```
 
 * Send sticker message by its `persistent_id`.
 
 ```lua
-sendSticker(chat_id, 0, 0, 1, nil, 'BQADAgADqQcAAm4y2AAB_DXqQNkDDWYC')
+sendSticker(1234567890, 0, 0, 1, nil, 'BQADAgADqQcAAm4y2AAB_DXqQNkDDWYC')
 ```
