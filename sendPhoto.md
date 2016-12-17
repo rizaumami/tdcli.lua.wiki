@@ -19,11 +19,11 @@ Option | Description
 * Send photo message from a message with `id` 212.
 
 ```lua
-sendPhoto(chat_id, 0, 0, 1, nil, 212, 'This is a photo.')
+sendPhoto(1234567890, 0, 0, 1, nil, 212, 'This is a photo.')
 ```
 
 * Send photo message by its `persistent_id`.
 
 ```lua
-sendPhoto(chat_id, 0, 0, 1, nil, 'AgADBQADWagxG2dukwvtaMb44zOBXrYfyjIABHH4Zoiei4pn0RgBAAEC')
+sendPhoto(1234567890, 0, 0, 1, nil, 'AgADBQADWagxG2dukwvtaMb44zOBXrYfyjIABHH4Zoiei4pn0RgBAAEC')
 ```
