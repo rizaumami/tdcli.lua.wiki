@@ -20,5 +20,5 @@ Option | Description
 ## Example
 
 ```lua
-sendContact(chat_id, 0, 0, 1, nil, 621234567890, 'Si', 'Anu', 133780085)
+sendContact(1234567890, 0, 0, 1, nil, 621234567890, 'Si', 'Anu', 133780085)
 ```
