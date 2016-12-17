@@ -17,11 +17,11 @@ Option | Description
 * Send animation message from a message with `id` 212.
 
 ```lua
-sendAnimation(chat_id, 0, 0, 1, nil, 212, nil, nil, 'This is a caption')
+sendAnimation(1234567890, 0, 0, 1, nil, 212, nil, nil, 'This is a caption')
 ```
 
 * Send animation message by its `persistent_id`.
 
 ```lua
-sendAnimation(chat_id, 0, 0, 1, nil, 'BQADBQADqQkAAmWZcgOrnrb11_LuQwI')
+sendAnimation(1234567890, 0, 0, 1, nil, 'BQADBQADqQkAAmWZcgOrnrb11_LuQwI')
 ```
