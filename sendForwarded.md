@@ -16,7 +16,7 @@ Option | Description
 
 ## Example
 
-Send forwarded message 212.
+Send forwarded message number `212` from chat `1234567890` into chat `1234567890`.
 
 ```lua
 sendForwarded(1234567890, 0, 0, 1, nil, 1234567890, 212)
