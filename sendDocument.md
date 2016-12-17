@@ -20,11 +20,11 @@ Option | Description
 * Send document message from a message with `id` 212.
 
 ```lua
-sendDocument(chat_id, 0, 0, 1, nil, 212, 'This is a document.')
+sendDocument(1234567890, 0, 0, 1, nil, 212, 'This is a document.')
 ```
 
 * Send document message from a local file.
 
 ```lua
-sendDocument(chat_id, 0, 0, 1, nil, '/tmp/anu.lua')
+sendDocument(1234567890, 0, 0, 1, nil, '/tmp/anu.lua')
 ```
