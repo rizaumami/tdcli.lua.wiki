@@ -20,5 +20,5 @@ Option | Description
 ## Example
 
 ```lua
-sendVenue(chat_id, 0, 0, 1, nil, -6.24745,107.148, 'Bekasi', 'Where is that?')
+sendVenue(1234567890, 0, 0, 1, nil, -6.24745,107.148, 'Bekasi', 'Where is that?')
 ```
