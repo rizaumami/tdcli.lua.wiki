@@ -23,17 +23,17 @@ Option | Description
 * Send video message from a message with `id` 212.
 
 ```lua
-sendVideo(chat_id, 0, 0, 1, nil, 212, nil, nil, nil, 'Video anu')
+sendVideo(1234567890, 0, 0, 1, nil, 212, nil, nil, nil, 'Video anu')
 ```
 
 * Send audio message from a local file.
 
 ```lua
-sendVideo(chat_id, 0, 0, 1, nil, '/tmp/video.mp4')
+sendVideo(1234567890, 0, 0, 1, nil, '/tmp/video.mp4')
 ```
 
 * Send audio message by its `persistent_id`.
 
 ```lua
-sendVideo(chat_id, 0, 0, 1, nil, 'AwADBQADAgAD89svB5Wbwx4qKGi9A')
+sendVideo(1234567890, 0, 0, 1, nil, 'AwADBQADAgAD89svB5Wbwx4qKGi9A')
 ```
