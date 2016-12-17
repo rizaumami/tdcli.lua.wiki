@@ -19,5 +19,5 @@ Option | Description
 Send forwarded message 212.
 
 ```lua
-sendForwarded(chat_id, 0, 0, 1, nil, chat_id, 212)
+sendForwarded(1234567890, 0, 0, 1, nil, 1234567890, 212)
 ```
