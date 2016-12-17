@@ -11,7 +11,7 @@ Option | Description
 `disable_notification` | Pass `true`, to disable notification about the message.  
 `from_background` | Pass `true`, if the message is sent from background.  
 `reply_markup` | Bots only. Markup for replying to message. 
-`voice Voice file to send. 
+`voice` | Voice file to send. 
 `duration` | Duration of voice in seconds.
 `waveform` | Waveform representation of the voice in 5-bit format. 
 `caption` | Voice caption, 0-200 characters.
