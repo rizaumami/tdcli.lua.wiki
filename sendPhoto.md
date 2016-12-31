@@ -16,7 +16,7 @@ Option | Description
 
 ## Example
 
-* Send photo message from a message with `id` 212.
+* Send photo message from a message using its file (photo) `id` 212 to group `1234567890`.
 
 ```lua
 sendPhoto(1234567890, 0, 0, 1, nil, 212, 'This is a photo.')
@@ -26,4 +26,10 @@ sendPhoto(1234567890, 0, 0, 1, nil, 212, 'This is a photo.')
 
 ```lua
 sendPhoto(1234567890, 0, 0, 1, nil, 'AgADBQADWagxG2dukwvtaMb44zOBXrYfyjIABHH4Zoiei4pn0RgBAAEC')
+```
+
+* Send photo message from local storage.
+
+```lua
+sendPhoto(1234567890, 0, 0, 1, nil, '/tmp/photo.jpg', 'Uploaded from /tmp')
 ```
