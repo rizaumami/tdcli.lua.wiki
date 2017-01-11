@@ -1,4 +1,5 @@
 [**Test script**](https://github.com/rizaumami/tdcli.lua/wiki/Test-script)  
+[**Frequently Asked Questions**](https://github.com/rizaumami/tdcli.lua/wiki/Ferquently-Asked-Questions)  
 **The Functions**
 - [getAuthState](https://github.com/rizaumami/tdcli.lua/wiki/getAuthState)
 - setAuthPhoneNumber
