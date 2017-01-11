@@ -3,4 +3,9 @@
 You're missing a callback function.  
 Please create a callback function on your script, even if it's just an empty one.  
 The callback name must follow this format: function name + `_cb`  
-Example: `sendText_cb` is callback for `sendtext` function.
+Example: 
+```lua
+local function sendText_cb(arg, data)
+end
+````
+Is callback for `sendText` function.
