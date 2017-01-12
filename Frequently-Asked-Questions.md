@@ -36,7 +36,7 @@ function sendText(chat_id, reply_to_message_id, text, disable_web_page_preview, 
   tdcli.sendText(chat_id, reply_to_message_id, 0, 1, nil, text, disable_web_page_preview, parse_mode)
 end
 ```
-So, nect time you need to send a text message, you just need to type:
+So, next time you need to send a text message, you just need to type:
 ```lua
 sendText(msg.chat_id_, msg.id_, "Hi, it's me")
 ```
