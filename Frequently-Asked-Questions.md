@@ -1,5 +1,4 @@
-**Why I always get** `1484111513.000000 lua: attempt to call a nil value` **?**  
-**The number always different and the functions are works.**  
+### Why I always get `1484111513.000000 lua: attempt to call a nil value`? The number always different and the functions are works.
 
 You're missing a global callback function.  
 Please create a global callback function on your script, even if it's just an empty one.  
@@ -11,7 +10,7 @@ tdcli.getMessage(msg.chat_id_, msg.reply_to_message_id_, patternsByReply, {
                  text = msg.content_.text_
 })
 ```
-Create a blobal callback function:  
+Create a global callback function:  
 ```lua
 function patternsByReply(arg, data)
 end
@@ -19,7 +18,7 @@ end
 
 ***
 
-**Why the function parameters are so long?**
+### Why the function parameters are so long?
 
 `tdcli.lua` meant to be a universal library. So, every parameter counts.  
 Just create a custom function as an alias to make it shorter and more fitted to your script.
