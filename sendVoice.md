@@ -1,7 +1,7 @@
 Send a voice message.
 
 ```lua
-sendVoice(chat_id, reply_to_message_id, disable_notification, from_background, reply_markup, voice, duration, waveform, caption)
+sendVoice(chat_id, reply_to_message_id, disable_notification, from_background, reply_markup, voice, duration, waveform, caption)  
 ```
 
 Option | Description
@@ -20,12 +20,12 @@ Option | Description
 
 * Send voice message from a message with `id` `212`.
 
-```lua
-sendVoice(1234567890, 0, 0, 1, nil, 212, nil, nil, 'The voice.')
-```
+  ```lua
+  sendVoice(1234567890, 0, 0, 1, nil, 212, nil, nil, 'The voice.')
+  ```
 
 * Send voice message by its `persistent_id`.
 
-```lua
-sendVoice(1234567890, 0, 0, 1, nil, 'AwADBQADAgAD89svB5Wbwx4qKGi9Ag')
-```
+  ```lua
+  sendVoice(1234567890, 0, 0, 1, nil, 'AwADBQADAgAD89svB5Wbwx4qKGi9Ag')
+  ```
