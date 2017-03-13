@@ -1,7 +1,7 @@
 Send a photo message.
 
 ```lua
-sendPhoto(chat_id, reply_to_message_id, disable_notification, from_background, reply_markup, photo, caption)
+sendPhoto(chat_id, reply_to_message_id, disable_notification, from_background, reply_markup, photo, caption)  
 ```
 
 Option | Description
@@ -16,20 +16,20 @@ Option | Description
 
 ## Example
 
-* Send photo message from a message using its file (photo) `id` 212 to group `1234567890`.
+* Send a photo message from a sent message using its file (photo) `id` 212 to group `1234567890`.
 
-```lua
-sendPhoto(1234567890, 0, 0, 1, nil, 212, 'This is a photo.')
-```
+  ```lua
+  sendPhoto(1234567890, 0, 0, 1, nil, 212, 'This is a photo.')
+  ```
 
-* Send photo message by its `persistent_id`.
+* Send a photo message from a sent message by its `persistent_id`.
 
-```lua
-sendPhoto(1234567890, 0, 0, 1, nil, 'AgADBQADWagxG2dukwvtaMb44zOBXrYfyjIABHH4Zoiei4pn0RgBAAEC')
-```
+  ```lua
+  sendPhoto(1234567890, 0, 0, 1, nil, 'AgADBQADWagxG2dukwvtaMb44zOBXrYfyjIABHH4Zoiei4pn0RgBAAEC')  
+  ```
 
-* Send photo message from local storage.
+* Send a photo message from local storage.
 
-```lua
-sendPhoto(1234567890, 0, 0, 1, nil, '/tmp/photo.jpg', 'Uploaded from /tmp')
-```
+  ```lua
+  sendPhoto(1234567890, 0, 0, 1, nil, '/tmp/photo.jpg', 'Uploaded from /tmp')
+  ```
