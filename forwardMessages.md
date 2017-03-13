@@ -4,9 +4,9 @@ Forwards previously sent messages.
 forwardMessages(chat_id, from_chat_id, message_ids, disable_notification)
 ```
 
-Returns forwarded messages in the same order as message identifiers passed in message_ids.  
+Returns forwarded messages in the same order as message identifiers passed in `message_ids`.  
 If message can't be forwarded, null will be returned instead of the message.  
-UpdateChatTopMessage will not be sent, so returned messages should be used to update chat top message.  
+`UpdateChatTopMessage` will not be sent, so returned messages should be used to update chat top message.  
 
 
 Option | Description
@@ -19,10 +19,14 @@ Option | Description
 
 ## Example
 
-```lua
-forwardMessages(1234567890, 567898765, {[0] = 212}, 0)
-```
+* Forward message (with id `212`) from `567898765` to `1234567890`.
 
-```lua
-forwardMessages(1234567890, 567898765, {[0] = 17, 8, 45}, 0)
-```
+  ```lua
+  forwardMessages(1234567890, 567898765, {[0] = 212}, 0)
+  ```
+
+* Forward messages (with id `17`, `8`, and `45`) from `567898765` to `1234567890` and disable the notification.
+
+  ```lua
+  forwardMessages(1234567890, 567898765, {[0] = 17, 8, 45}, 1)
+  ```
