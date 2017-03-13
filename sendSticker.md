@@ -16,14 +16,14 @@ Option | Description
 
 ## Example
 
-* Send sticker message from a message with `id` 212.
+* Send a sticker message from an already sent message with `id` 212.
 
-```lua
-sendSticker(1234567890, 0, 0, 1, nil, 212)
-```
+  ```lua
+  sendSticker(1234567890, 0, 0, 1, nil, 212)
+  ```
 
-* Send sticker message by its `persistent_id`.
+* Send a sticker message from an already sent message by its `persistent_id`.
 
-```lua
-sendSticker(1234567890, 0, 0, 1, nil, 'BQADAgADqQcAAm4y2AAB_DXqQNkDDWYC')
-```
+  ```lua
+  sendSticker(1234567890, 0, 0, 1, nil, 'BQADAgADqQcAAm4y2AAB_DXqQNkDDWYC')
+  ```
