@@ -1,7 +1,7 @@
 Send a video message.
 
 ```lua
-sendVideo(chat_id, reply_to_message_id, disable_notification, from_background, reply_markup, video, duration, width, height, caption)
+sendVideo(chat_id, reply_to_message_id, disable_notification, from_background, reply_markup, video, duration, width, height, caption)  
 ```
 
 Option | Description
@@ -22,18 +22,18 @@ Option | Description
 
 * Send video message from a message with `id` 212.
 
-```lua
-sendVideo(1234567890, 0, 0, 1, nil, 212, nil, nil, nil, 'Video anu')
-```
+  ```lua
+  sendVideo(1234567890, 0, 0, 1, nil, 212, nil, nil, nil, 'Video anu')
+  ```
 
 * Send audio message from a local file.
 
-```lua
-sendVideo(1234567890, 0, 0, 1, nil, '/tmp/video.mp4')
-```
+  ```lua
+  sendVideo(1234567890, 0, 0, 1, nil, '/tmp/video.mp4')
+  ```
 
 * Send audio message by its `persistent_id`.
 
-```lua
-sendVideo(1234567890, 0, 0, 1, nil, 'AwADBQADAgAD89svB5Wbwx4qKGi9A')
-```
+  ```lua
+  sendVideo(1234567890, 0, 0, 1, nil, 'AwADBQADAgAD89svB5Wbwx4qKGi9A')
+  ```
