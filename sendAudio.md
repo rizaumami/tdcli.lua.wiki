@@ -1,7 +1,7 @@
 Send an audio message.
 
 ```lua
-sendAudio(chat_id, reply_to_message_id, disable_notification, from_background, reply_markup, audio, duration, title, performer, caption)
+sendAudio(chat_id, reply_to_message_id, disable_notification, from_background, reply_markup, audio, duration, title, performer, caption)  
 ```
 
 Option | Description
@@ -22,18 +22,18 @@ Option | Description
 
 * Send audio message from a message with `id` 212.
 
-```lua
-sendAudio(1234567890, 0, 0, 1, nil, 212)
-```
+  ```lua
+  sendAudio(1234567890, 0, 0, 1, nil, 212)
+  ```
 
 * Send audio message from a local file.
 
-```lua
-sendAudio(1234567890, 0, 0, 1, nil, '/tmp/music.mp3')
-```
+  ```lua
+  sendAudio(1234567890, 0, 0, 1, nil, '/tmp/music.mp3')
+  ```
 
 * Send audio message by its `persistent_id`.
 
-```lua
-sendAudio(1234567890, 0, 0, 1, nil, 'BQADBQADugIAAlACfAHYo-ndqs6ZVAI', nil, nil, nil, 'T-Ara')
-```
+  ```lua
+  sendAudio(1234567890, 0, 0, 1, nil, 'BQADBQADugIAAlACfAHYo-ndqs6ZVAI', nil, nil, nil, 'T-Ara')  
+  ```
