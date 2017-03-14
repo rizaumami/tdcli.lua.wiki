@@ -16,12 +16,12 @@ Option | Description
 
 * Reports `1234567890` as a spam chat.
 
-```lua
-changeChatReportSpamState(1234567890, 1)
-```
+  ```lua
+  changeChatReportSpamState(1234567890, 1)
+  ```
 
 * Reports `1234567890` as not a spam chat.
 
-```lua
-changeChatReportSpamState(1234567890, 0)
-```
+  ```lua
+  changeChatReportSpamState(1234567890, 0)
+  ```
