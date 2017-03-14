@@ -15,6 +15,8 @@ Option | Description
 
 ## Example
 
-```lua
-searchPublicChats('pegelinux')
-```
+* Search public chats wich its username prefixed by "pegel"
+
+  ```lua
+  searchPublicChats("pegel")
+  ```
