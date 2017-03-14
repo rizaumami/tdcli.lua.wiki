@@ -11,8 +11,8 @@ Option | Description
 
 ## Example
 
-Returns information about message `212`.
+* Returns information about message with id `212`.
 
-```lua
-getMessage(1234567890, 212)
-```
+  ```lua
+  getMessage(1234567890, 212)
+  ```
