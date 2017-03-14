@@ -13,8 +13,8 @@ Option | Description
 
 ## Example
 
-Returns information about messages `212`, `101`, and `666`.
+* Returns information about messages with ids `212`, `101`, and `666`.
 
-```lua
-getMessages(1234567890, {[0] = 212, 101, 666})
-```
+  ```lua
+  getMessages(1234567890, {[0] = 212, 101, 666})
+  ```
