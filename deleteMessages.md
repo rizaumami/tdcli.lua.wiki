@@ -13,14 +13,14 @@ Option | Description
 
 ## Example
 
-* Deletes `212` message.
+* Deletes message with id `212`.
 
-```lua
-deleteMessages(1234567890, {[0] = 212})
-```
+  ```lua
+  deleteMessages(1234567890, {[0] = 212})
+  ```
 
 * Deletes messages number `212` and `101`.
 
-```lua
-deleteMessages(1234567890, {[0] = 212, 101})
-```
+  ```lua
+  deleteMessages(1234567890, {[0] = 212, 101})
+  ```
