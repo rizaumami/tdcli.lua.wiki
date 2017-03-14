@@ -1,7 +1,7 @@
 Changes user password.  
 
 ```lua
-setPassword(old_password, new_password, new_hint, set_recovery_email, new_recovery_email)
+setPassword(old_password, new_password, new_hint, set_recovery_email, new_recovery_email)  
 ```
 
 If new recovery email is specified, then error `EMAIL_UNCONFIRMED` is returned and password change will not be applied until email will be confirmed.  
@@ -18,6 +18,8 @@ Option | Description
 
 ## Example
 
-```lua
-setPassword('my01dp455', 'N3wp455w0rd', 'I have no clue', 0, '')
-```
+* Change old `my01dp455` password to `N3wp455w0rd` and give `I have no clue` as a hint.
+
+  ```lua
+  setPassword('my01dp455', 'N3wp455w0rd', 'I have no clue', 0, '')
+  ```
