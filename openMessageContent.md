@@ -11,6 +11,8 @@ Option | Description
 
 ## Example
 
-```lua
-openMessageContent(1234567890, 212)
-```
+* Open message with id `212`
+
+  ```lua
+  openMessageContent(1234567890, 212)
+  ```
