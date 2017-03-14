@@ -10,10 +10,14 @@ Option | Description
 
 ## Example
 
-```lua
-getPrivacy('UserStatus')
-```
+* Who can see your Last Seen time?
 
-```lua
-getPrivacy('ChatInvite')
-```
+  ```lua
+  getPrivacy('UserStatus')
+  ```
+
+* Who can add me to group chats?
+
+  ```lua
+  getPrivacy('ChatInvite')
+  ```
