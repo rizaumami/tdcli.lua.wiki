@@ -13,6 +13,8 @@ Option | Description
 
 ## Example
 
-```lua
-searchChats('pegelinux', 17)
-```
+*  Search "pegel" in title or username of known chats, and limit the results to 17.
+
+  ```lua
+  searchChats("pegel", 17)
+  ```
