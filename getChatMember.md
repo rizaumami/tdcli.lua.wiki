@@ -11,6 +11,8 @@ Option | Description
 
 ## Example
 
-```lua
-getChatMember(1234567890, 133780085)
-```
+* Returns information about `133780085`, a member of `1234567890` chat.
+
+  ```lua
+  getChatMember(1234567890, 133780085)
+  ```
