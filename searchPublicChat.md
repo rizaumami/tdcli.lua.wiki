@@ -13,6 +13,8 @@ Option | Description
 
 ## Example
 
-```lua
-searchPublicChat(pegelinux)
-```
+* Search for @pegelinux public chat.
+
+  ```lua
+  searchPublicChat("pegelinux")
+  ```
