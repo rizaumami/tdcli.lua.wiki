@@ -16,6 +16,20 @@ Option | Description
 
 ## Example
 
-```lua
-changeChatPhoto(1234567890, '/tmp/foto.jpg')
-```
+* Change chat `1234567890` photo by the message_id of sent photo message.
+
+  ```lua
+  changeChatPhoto(1234567890, 212)
+  ```
+
+* Change chat `1234567890` photo by the persistent_id of sent photo message.
+
+  ```lua
+  changeChatPhoto(1234567890, 'AgADBQADWagxG2dukwvtaMb44zOBXrYfyjIABHH4Zoiei4pn0RgBAAEC')
+  ```
+
+* Change chat `1234567890` photo from local storage.
+
+  ```lua
+  changeChatPhoto(1234567890, '/tmp/foto.jpg')
+  ```
