@@ -10,8 +10,8 @@ Option | Description
 
 ## Example
 
-Returns information about file `212`.
+* Returns information about file with id `212`.
 
-```lua
-getFile(212)
-```
+  ```lua
+  getFile(212)
+  ```
