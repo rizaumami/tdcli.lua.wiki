@@ -14,6 +14,8 @@ Option | Description
 
 ## Example
 
-```lua
-getChats(9223372036854775807, 0, 20)
-```
+* Get list of chats from the beginning, and limit the results to 20.
+
+  ```lua
+  getChats(9223372036854775807, 0, 20)
+  ```
