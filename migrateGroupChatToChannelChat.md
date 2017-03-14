@@ -10,6 +10,8 @@ Option | Description
 
 ## Example
 
-```lua
-migrateGroupChatToChannelChat(1234567890)
-```
+* Migrate group `1234567890` to channel supergroup.
+
+  ```lua
+  migrateGroupChatToChannelChat(1234567890)
+  ```
