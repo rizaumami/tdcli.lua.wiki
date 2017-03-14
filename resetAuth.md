@@ -14,13 +14,14 @@ If `force` == `true` then succeeds almost immediately without cleaning anything 
 
 ## Example  
 
-Soft log out from currently logged in user.  
+* Soft log out from currently logged in user.  
 
-```lua
-resetAuth(0)
-```
-Log out from currently logged in user and delete all of its local data.  
+  ```lua
+  resetAuth(0)
+  ```
 
-```lua
-resetAuth(1)
-```
+* Log out from currently logged in user and delete all of its local data.  
+
+  ```lua
+  resetAuth(1)
+  ```
