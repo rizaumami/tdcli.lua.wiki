@@ -14,66 +14,66 @@ Option | Description
 
 * ser typing message.
 
-```lua
-sendChatAction(1234567890, 'Typing')
-```
+  ```lua
+  sendChatAction(1234567890, 'Typing')
+  ```
 
 * User cancels typing.
 
-```lua
-sendChatAction(1234567890, 'Cancel')
-```
+  ```lua
+  sendChatAction(1234567890, 'Cancel')
+  ```
 
 * User records a video.
 
-```lua
-sendChatAction(1234567890, 'RecordVideo')
-```
+  ```lua
+  sendChatAction(1234567890, 'RecordVideo')
+  ```
 
 * User uploads a video.
 
-```lua
-sendChatAction(1234567890, 'UploadVideo', 100)
-```
+  ```lua
+  sendChatAction(1234567890, 'UploadVideo', 100)
+  ```
 
 * User records voice message.
 
-```lua
-sendChatAction(1234567890, 'RecordVoice')
-```
+  ```lua
+  sendChatAction(1234567890, 'RecordVoice')
+  ```
 
 * User uploads voice message.
 
-```lua
-sendChatAction(1234567890, 'UploadVoice', 100)
-```
+  ```lua
+  sendChatAction(1234567890, 'UploadVoice', 100)
+  ```
 
 * User uploads a photo.
 
-```lua
-sendChatAction(1234567890, 'UploadPhoto', 100)
-```
+  ```lua
+  sendChatAction(1234567890, 'UploadPhoto', 100)
+  ```
 
 * User uploads a document.
 
-```lua
-sendChatAction(1234567890, 'UploadDocument', 100)
-```
+  ```lua
+  sendChatAction(1234567890, 'UploadDocument', 100)
+  ```
 
 * User sends geolocation.
 
-```lua
-sendChatAction(1234567890, 'GeoLocation')
-```
+  ```lua
+  sendChatAction(1234567890, 'GeoLocation')
+  ```
 
 * User chooses contact to send.
 
-```lua
-sendChatAction(1234567890, 'ChooseContact')
-```
+  ```lua
+  sendChatAction(1234567890, 'ChooseContact')
+  ```
 
 * User starts to play a game.
 
-```lua
-sendChatAction(1234567890, 'StartPlayGame')
-```
+  ```lua
+  sendChatAction(1234567890, 'StartPlayGame')
+  ```
