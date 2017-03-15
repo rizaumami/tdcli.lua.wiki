@@ -15,12 +15,12 @@ Option | Description
 
 * Gives all members of the group editor rights. 
 
-```lua
-toggleGroupEditors(1234567890, 1)
-```
+  ```lua
+  toggleGroupEditors(1234567890, 1)
+  ```
 
 * Revokes all members of the group editor rights. 
 
-```lua
-toggleGroupEditors(1234567890, 0)
-```
+  ```lua
+  toggleGroupEditors(1234567890, 0)
+  ```
