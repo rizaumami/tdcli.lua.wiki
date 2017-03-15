@@ -12,6 +12,8 @@ Option | Description
 
 ## Example
 
-```lua
-reportChannelSpam(1234567890, 133780085, {[0] = 212, 101, 666})
-```
+* Reports message `212`, `101`, and `666` sent by `133780085` in chat `1234567890` as spam.
+
+  ```lua
+  reportChannelSpam(1234567890, 133780085, {[0] = 212, 101, 666})
+  ```
