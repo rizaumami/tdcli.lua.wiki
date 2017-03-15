@@ -10,6 +10,14 @@ Option | Description
 
 ## Example
 
-```lua
-getStickerSets(1)
-```
+* Get installed sticker sets, but returns only the enabled sticker sets.
+
+  ```lua
+  getStickerSets(1)
+  ```
+
+* Returns all of installed sticker sets.
+
+  ```lua
+  getStickerSets(0)
+  ```
