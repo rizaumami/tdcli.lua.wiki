@@ -30,7 +30,7 @@ Option | Description
   getNotificationSettings('GroupChats')
   ```
 
-* NNotification settings applied to all chats.
+* Notification settings applied to all chats.
 
   ```lua
   getNotificationSettings('AllChats')
