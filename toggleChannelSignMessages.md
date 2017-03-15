@@ -16,12 +16,12 @@ Option | Description
 
 * Enables sender signature on sent messages in the channel.  
 
-```lua
-toggleChannelInvites(1234567890, 1)
-```
+  ```lua
+  toggleChannelInvites(1234567890, 1)
+  ```
 
 * Disables sender signature on sent messages in the channel.  
 
-```lua
-toggleChannelInvites(1234567890, 0)
-```
+  ```lua
+  toggleChannelInvites(1234567890, 0)
+  ```
