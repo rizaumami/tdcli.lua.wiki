@@ -14,12 +14,12 @@ Option | Description
 
 * Change currently logged in username to "wiro212"
 
-```lua
-changeUsername('wiro212')
-```
+  ```lua
+  changeUsername('wiro212')
+  ```
 
-* Remove currently logged in username.
+* Delete currently logged in username.
 
-```lua
-changeUsername('')
-```
+  ```lua
+  changeUsername('')
+  ```
