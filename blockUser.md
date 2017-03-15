@@ -10,8 +10,8 @@ Option | Description
 
 ## Example
 
-Block user `133780085`.
+* Block user `133780085`.
 
-```lua
-blockUser(133780085)
-```
+  ```lua
+  blockUser(133780085)
+  ```
