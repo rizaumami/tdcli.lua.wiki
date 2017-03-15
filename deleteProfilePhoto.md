@@ -12,6 +12,8 @@ Option | Description
 
 ## Example
 
-```lua
-deleteProfilePhoto(45)
-```
+* Deletes currently logged in profile photo. A user can have alots of profile photo, this example remove profile photo wich its id is `45`.
+
+  ```lua
+  deleteProfilePhoto(45)
+  ```
