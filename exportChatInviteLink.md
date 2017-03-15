@@ -6,6 +6,7 @@ exportChatInviteLink(chat_id)
 
 Available for group and channel chats.  
 Only creator of the chat can export chat invite link.  
+The newly generated link will replace (revoke) the current invite link.
 
 Option | Description
 -------|------------
@@ -13,6 +14,8 @@ Option | Description
 
 ## Example
 
-```lua
-exportChatInviteLink(1234567890)
-```
+* Generates new chat invite link for `1234567890`.
+ 
+  ```lua
+  exportChatInviteLink(1234567890)
+  ```
