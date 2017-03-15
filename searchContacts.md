@@ -11,6 +11,8 @@ Option | Description
 
 ## Example
 
-```lua
-searchContacts('Mimin', 5)
-```
+* Search for "Mimin" in known user contacts. Limit the results to 5.
+
+  ```lua
+  searchContacts('Mimin', 5)
+  ```
