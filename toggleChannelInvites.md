@@ -16,12 +16,12 @@ Option | Description
 
 * Gives right to invite new members to all current members of the channel.  
 
-```lua
-toggleChannelInvites(1234567890, 1)
-```
+  ```lua
+  toggleChannelInvites(1234567890, 1)
+  ```
 
 * Revokes right to invite new members to all current members of the channel.  
 
-```lua
-toggleChannelInvites(1234567890, 0)
-```
+  ```lua
+  toggleChannelInvites(1234567890, 0)
+  ```
