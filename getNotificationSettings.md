@@ -4,7 +4,7 @@ Returns notification settings for given scope.
 getNotificationSettings(scope, chat_id)
 ```
 
-scope = Chat(chat_id)|PrivateChats|GroupChats|AllChats|  
+scope = `Chat`(chat_id) | `PrivateChats` | `GroupChats` | `AllChats`  
 
 Option | Description
 -------|------------
@@ -14,24 +14,24 @@ Option | Description
 
 * Notification settings applied to particular chat `1234567890`.
 
-```lua
-getNotificationSettings('Chat', 1234567890)
-```
+  ```lua
+  getNotificationSettings('Chat', 1234567890)
+  ```
 
 * Notification settings applied to all private chats.
 
-```lua
-getNotificationSettings('PrivateChats')
-```
+  ```lua
+  getNotificationSettings('PrivateChats')
+  ```
 
 * Notification settings applied to all group chats.
 
-```lua
-getNotificationSettings('GroupChats')
-```
+  ```lua
+  getNotificationSettings('GroupChats')
+  ```
 
 * NNotification settings applied to all chats.
 
-```lua
-getNotificationSettings('AllChats')
-```
+  ```lua
+  getNotificationSettings('AllChats')
+  ```
