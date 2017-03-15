@@ -10,6 +10,8 @@ Option | Description
 
 ## Example
 
-```lua
-unblockUser(133780085)
-```
+* Unblock user `133780085`
+
+  ```lua
+  unblockUser(133780085)
+  ```
