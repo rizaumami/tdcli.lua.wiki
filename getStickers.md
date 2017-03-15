@@ -10,6 +10,8 @@ Option | Description
 
 ## Example
 
-```lua
-getStickers('😂')
-```
+* Returns stickers corresponding to 😂 emoji.
+
+  ```lua
+  getStickers('😂')
+  ```
