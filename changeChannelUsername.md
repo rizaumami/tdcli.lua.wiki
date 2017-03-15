@@ -15,12 +15,12 @@ Option | Description
 
 * Change channel `1234567890` username to `foulchan`.  
 
-```lua
-changeChannelUsername(channel_id, 'foulchan')
-```
+  ```lua
+  changeChannelUsername(channel_id, 'foulchan')
+  ```
 
 * Remove channel `1234567890` username.  
 
-```lua
-changeChannelUsername(channel_id, '')
-```
+  ```lua
+  changeChannelUsername(channel_id, '')
+  ```
