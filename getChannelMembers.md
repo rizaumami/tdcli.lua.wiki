@@ -17,24 +17,24 @@ Option | Description
 
 * Return recently active users in reverse chronological order.
 
-```lua
-getChannelMembers(1234567890, 0, 'Recent', 20)
-```
+  ```lua
+  getChannelMembers(1234567890, 0, 'Recent', 20)
+  ```
 
 * Return privileged members, i.e. creator, editors and moderators are returned.
 
-```lua
-getChannelMembers(1234567890, 0, 'Administrators', 20)
-```
+  ```lua
+  getChannelMembers(1234567890, 0, 'Administrators', 20)
+  ```
 
 * Return kicked from the channel.
 
-```lua
-getChannelMembers(1234567890, 0, 'Kicked', 20)
-```
+  ```lua
+  getChannelMembers(1234567890, 0, 'Kicked', 20)
+  ```
 
 * Return bots in the channel.
 
-```lua
-getChannelMembers(1234567890, 0, 'Bots', 20)
-```
+  ```lua
+  getChannelMembers(1234567890, 0, 'Bots', 20)
+  ```
