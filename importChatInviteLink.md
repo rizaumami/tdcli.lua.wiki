@@ -13,6 +13,8 @@ Option | Description
 
 ## Example
 
-```lua
-importChatInviteLink('https://telegram.me/joinchat/AAZTvzwRgCYrDGW9MXBhfg')
-```
+* Join chats which its invite link is https://telegram.me/joinchat/AAZTvzwRgCYrDGW9MXBhfg.
+
+  ```lua
+  importChatInviteLink('https://telegram.me/joinchat/AAZTvzwRgCYrDGW9MXBhfg')
+  ```
