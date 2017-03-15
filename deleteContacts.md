@@ -12,12 +12,12 @@ Option | Description
 
 * Deletes `133780085` from contacts list. 
 
-```lua
-deleteContacts({[0] = 133780085})
-```
+  ```lua
+  deleteContacts({[0] = 133780085})
+  ```
 
 * Deletes `133780085`, `11111111`, and `98765432` from contacts list. 
 
-```lua
-deleteContacts({[0] = 133780085, 11111111, 98765432})
-```
+  ```lua
+  deleteContacts({[0] = 133780085, 11111111, 98765432})
+  ```
