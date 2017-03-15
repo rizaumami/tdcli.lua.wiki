@@ -15,18 +15,6 @@ Option | Description
 
 ## Example
 
-* Change currently logged in user photo by the message_id of sent photo message.
-
-  ```lua
-  setProfilePhoto(212)
-  ```
-
-* Change currently logged in user photo by the persistent_id of sent photo message.
-
-  ```lua
-  setProfilePhoto('AgADBQADWagxG2dukwvtaMb44zOBXrYfyjIABHH4Zoiei4pn0RgBAAEC')
-  ```
-
 * Change currently logged in user photo from local storage.
 
   ```lua
