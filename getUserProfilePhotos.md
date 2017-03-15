@@ -14,6 +14,8 @@ Option | Description
 
 ## Example
 
-```lua
-getUserProfilePhotos(133780085, 0, 17)
-```
+* Get `133780085` profiles photo. Because a user can have alots of photos, limit the results to 17.
+
+  ```lua
+  getUserProfilePhotos(133780085, 0, 17)
+  ```
