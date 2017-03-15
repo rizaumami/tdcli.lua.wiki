@@ -11,6 +11,8 @@ Option | Description
 
 ## Example
 
-```lua
-getBlockedUsers(0, 20)
-```
+* Get 20 blocked users
+
+  ```lua
+  getBlockedUsers(0, 20)
+  ```
