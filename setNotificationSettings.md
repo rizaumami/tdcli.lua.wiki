@@ -15,23 +15,24 @@ Option | Description
 
 * Notification settings applied to `1234567890` chat.
 
-```lua
-setNotificationSettings('Chat', 1234567890, 20, 0)
-```
+  ```lua
+  setNotificationSettings('Chat', 1234567890, 20, 0)
+  ```
 
 * Notification settings applied to all private chats.
 
-```lua
-setNotificationSettings('Chat', nil, 20, 0)
-```
+  ```lua
+  setNotificationSettings('Chat', nil, 20, 0)
+  ```
+
 * Notification settings applied to all group chats.
 
-```lua
-setNotificationSettings('Chat', nil, 20, 0)
-```
+  ```lua
+  setNotificationSettings('Chat', nil, 20, 0)
+  ```
 
 * Notification settings applied to all chats.
 
-```lua
-setNotificationSettings('Chat', nil, 20, 0)
-```
+  ```lua
+  setNotificationSettings('Chat', nil, 20, 0)
+  ```
