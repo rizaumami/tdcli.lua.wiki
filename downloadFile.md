@@ -13,6 +13,8 @@ Option | Description
 
 ## Example
 
-```lua
-downloadFile(17)
-```
+* Download file with id `17`
+
+  ```lua
+  downloadFile(17)
+  ```
