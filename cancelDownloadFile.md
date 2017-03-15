@@ -12,8 +12,8 @@ Option | Description
 
 ## Example
 
-Stop downloading file `212`.
+* Stop downloading file with id `212`.
 
-```lua
-cancelDownloadFile(212)
-```
+  ```lua
+  cancelDownloadFile(212)
+  ```
