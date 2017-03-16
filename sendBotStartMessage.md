@@ -30,7 +30,6 @@ There are alot of parameters to start a bot, please try one of these notes:
   ```lua
   sendBotStartMessage(541771087, 541771087, 'start')
   sendBotStartMessage(541771087, 1234567890, 'startgroup')
-  sendBotStartMessage(541771087, 541771087, 'help')
   ```
 
 * If not by private message, make sure the bot is in the same chat as you.
