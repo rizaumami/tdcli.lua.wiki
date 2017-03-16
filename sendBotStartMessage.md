@@ -17,10 +17,24 @@ Option | Description
 
 ## Example
 
-```lua
-sendBotStartMessage(541771087, 1234567890, 'start')
-```
+There are alot of parameters to start a bot, please try one of these notes:  
 
-```lua
-sendBotStartMessage(541771087, 1234567890, 'startgroup')
-```
+* Privately message the bot by using the `bot_user_id` on both `chat_id_` and `bot_user_id_`
+
+  ```lua
+  sendBotStartMessage(541771087, 541771087, 'start')
+  ```
+
+* Use parameter that used by the bot. See https://api.telegram.org/bots#deep-linking.
+
+  ```lua
+  sendBotStartMessage(541771087, 541771087, 'start')
+  sendBotStartMessage(541771087, 1234567890, 'startgroup')
+  sendBotStartMessage(541771087, 541771087, 'help')
+  ```
+
+* If not by private message, make sure the bot is in the same chat as you.
+
+  ```lua
+  sendBotStartMessage(541771087, 1234567890, 'start')
+  ```
