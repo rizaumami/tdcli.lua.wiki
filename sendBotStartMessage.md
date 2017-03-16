@@ -13,7 +13,7 @@ Option | Description
 -------|------------
 `bot_user_id` | Identifier of the bot.  
 `chat_id` | Identifier of the chat.  
-`parameter` | Hidden `parameter` sent to bot for deep linking (https://api.telegram.org/bots#deep-linking). The parameters are `start` or `startgroup` or custom as defined by bot creator.
+`parameter` | Hidden `parameter` sent to bot for deep linking (https://core.telegram.org/bots#deep-linking). The parameters are `start` or `startgroup` or custom as defined by bot creator.
 
 ## Example
 
@@ -25,7 +25,7 @@ There are alot of parameters to start a bot, please try one of these notes:
   sendBotStartMessage(541771087, 541771087, 'start')
   ```
 
-* Use parameter that used by the bot. See https://api.telegram.org/bots#deep-linking.
+* Use parameter that used by the bot. See https://core.telegram.org/bots#deep-linking.
 
   ```lua
   sendBotStartMessage(541771087, 541771087, 'start')
