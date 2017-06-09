@@ -1,4 +1,5 @@
 Creates new group chat and send corresponding `messageGroupChatCreate`, returns created chat.  
+Need at least two users to create a group.
 
 ```lua
 createNewGroupChat(user_ids, title)
@@ -11,7 +12,7 @@ Option | Description
 
 ## Example
 
-Create "_Pos Ronda_" group and add `133780085` and `81680085` as its members.
+Create a group titled "Test Group" and add `194211431` and `345829823` as its members.  
 
 ```lua
 createNewGroupChat({[0] = 194211431, 345829823}, "Test Group")
