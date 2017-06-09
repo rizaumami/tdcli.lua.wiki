@@ -13,3 +13,10 @@ Option | Description
 ```lua
 getRecoveryEmail('my53cr37p455w0rd')
 ```
+**Response**:
+```js
+{
+  ID = "RecoveryEmail",
+  recovery_email_ = "imel@anu.org"
+}
+```
