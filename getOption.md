@@ -15,3 +15,12 @@ Option | Description
 ```lua
 getOption('network_unreachable')
 ```
+
+**Response**:
+
+```js
+{
+  ID = "OptionBoolean",
+  value_ = false
+}
+```
