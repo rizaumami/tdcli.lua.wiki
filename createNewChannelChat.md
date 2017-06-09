@@ -15,7 +15,7 @@ Option | Description
 * Create super group  
 
   ```lua
-  createNewChannelChat('My Kewl SuperGroup', 1, 'My Supergroup, my rules')
+  createNewChannelChat('My SuperGroup', 1, 'My Supergroup, my rules')
   ```
   
   **Response**:
