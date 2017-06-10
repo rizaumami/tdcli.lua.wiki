@@ -25,7 +25,7 @@ Option | Description
     ID = "Chats",
     chats_ = {
       {
-        ... REDACTED to make it short ...
+        ... REDACTED to keep it short ...
       },
       [0] = {
         ID = "Chat",
