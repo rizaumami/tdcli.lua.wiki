@@ -17,3 +17,10 @@ Option | Description
 ```lua
 pinChannelMessage(1234567890, 212, 0)
 ```
+
+**Response**:
+```js
+{
+  ID = "Ok"
+}
+```
