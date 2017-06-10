@@ -10,8 +10,18 @@ Option | Description
 
 ## Example
 
-returns information about file `BQADBQADjwADZ26TC2i5-hRlsL9LAg`.
+* Get information for file `AgADBAADyNM3Gw4dZAc3cMcrPSZ5g4J6XhkABP2pQwPTpi3dnG0EAAEC`.
 
-```lua
-getFilePersistent('BQADBQADjwADZ26TC2i5-hRlsL9LAg')
-```
+  ```lua
+  getFilePersistent('AgADBAADyNM3Gw4dZAc3cMcrPSZ5g4J6XhkABP2pQwPTpi3dnG0EAAEC')
+  ```
+  **Response**:
+  ```js
+  {
+    ID = "File",
+    id_ = 1160,
+    path_ = false,
+    persistent_id_ = "AgADBAADyNM3Gw4dZAc3cMcrPSZ5g4J6XhkABP2pQwPTpi3dnG0EAAEC",
+    size_ = 9668
+  }
+  ```
