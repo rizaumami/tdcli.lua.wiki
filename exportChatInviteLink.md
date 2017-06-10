@@ -19,3 +19,10 @@ Option | Description
   ```lua
   exportChatInviteLink(1234567890)
   ```
+  **Response**:
+  ```js
+  {
+    ID = "ChatInviteLink",
+    invite_link_ = "https://t.me/joinchat/AAAAAEPfvW51xat27vi2-A"
+  }
+  ```
