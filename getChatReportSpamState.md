@@ -13,3 +13,11 @@ Option | Description
 ```lua
 getChatReportSpamState(1234567890)
 ```
+
+**Response**:
+```js
+{
+  ID = "ChatReportSpamState",
+  can_report_spam_ = false
+}
+```
