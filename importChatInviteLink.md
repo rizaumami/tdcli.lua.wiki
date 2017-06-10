@@ -11,10 +11,18 @@ Option | Description
 -------|------------
 `invite_link` | Invite link to import. Should begin with "https://telegram.me/joinchat/".  
 
+NOTE: _Up to `telegram-cli-1222` you have to use telegram.me instead of t.me_.
+
 ## Example
 
 * Join chats which its invite link is https://telegram.me/joinchat/AAZTvzwRgCYrDGW9MXBhfg.
 
   ```lua
   importChatInviteLink('https://telegram.me/joinchat/AAZTvzwRgCYrDGW9MXBhfg')
+  ```
+  **Response**:
+  ```js
+  {
+    ID = "Ok"
+  }
   ```
