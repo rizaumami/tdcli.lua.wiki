@@ -14,10 +14,10 @@ Option | Description
 
 ## Example
 
-* List 20 common chats with `133780085`.
+* List 20 common chats with `345829823`.
 
   ```lua
-  getCommonChats(133780085, 0, 20)
+  getCommonChats(345829823, 0, 20)
   ```
   **Response**:
   ```js
