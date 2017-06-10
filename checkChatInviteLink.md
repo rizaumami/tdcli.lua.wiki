@@ -28,7 +28,48 @@ Option | Description
     is_supergroup_channel_ = true,
     member_count_ = 109,
     members_ = {
-      { 10 members, REDACTED } 
+      {
+        ID = "User",
+        first_name_ = "Mentari",
+        foreign_link_ = {
+          ID = "LinkStateNone"
+        },
+        have_access_ = false,
+        id_ = REDACTED,
+        is_verified_ = false,
+        last_name_ = false,
+        my_link_ = {
+          ID = "LinkStateKnowsPhoneNumber"
+        },
+        phone_number_ = false,
+        profile_photo_ = {
+          ID = "ProfilePhoto",
+          big_ = {
+            ID = "File",
+            id_ = 1180,
+            path_ = false,
+            persistent_id_ = "AQADBQADzacxG1ACfAEACLIXHSwABDkQ5rMLq76zojAAAgI",
+            size_ = 0
+          },
+          id_ = "106963034226927565",
+          small_ = {
+            ID = "File",
+            id_ = 1179,
+            path_ = false,
+            persistent_id_ = "AQADBQADzacxG1ACfAEACLIXHSwABGJb2dSNxephoDAAAgI",
+            size_ = 0
+          }
+        },
+        restriction_reason_ = false,
+        status_ = {
+          ID = "UserStatusEmpty"
+        },
+        type_ = {
+          ID = "UserTypeGeneral"
+        },
+        username_ = false
+      },
+      { ... etc until 10th members, REDACTED ... }
     },
     photo_ = {
       ID = "ChatPhoto",
