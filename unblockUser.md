@@ -15,3 +15,9 @@ Option | Description
   ```lua
   unblockUser(133780085)
   ```
+  **Response**:
+  ```js
+  {
+    ID = "Ok"
+  }
+  ```
