@@ -12,14 +12,15 @@ Option | Description
 
 ## Example
 
-Pin message on channel `1234567890`.
+* Unpin message on supergroup channel `1234567890`.
 
-```lua
-unpinChannelMessage(1234567890)
-```
-**Response**:
-```js
-{
-  ID = "Ok"
-}
-```
+  ```lua
+  unpinChannelMessage(1234567890)
+  ```
+
+  **Response**:
+  ```js
+  {
+    ID = "Ok"
+  }
+  ```
