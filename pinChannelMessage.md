@@ -14,13 +14,15 @@ Option | Description
 
 ## Example
 
-```lua
-pinChannelMessage(1234567890, 212, 0)
-```
+* Pin message number `212` in group `1234567890` and notify all members.
 
-**Response**:
-```js
-{
-  ID = "Ok"
-}
-```
+  ```lua
+  pinChannelMessage(1234567890, 212, 0)
+  ```
+
+  **Response**:
+  ```js
+  {
+    ID = "Ok"
+  }
+  ```
