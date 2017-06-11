@@ -13,8 +13,14 @@ Option | Description
 
 ## Example
 
-Changes information about the channel `1234567890` to "_My channel, my rules!_".
+* Changes information about the channel `1234567890` to "_My channel, my rules!_".
 
-```lua
-changeChannelAbout(1234567890, 'My channel, my rules!')
-```
+  ```lua
+  changeChannelAbout(1234567890, 'My channel, my rules!')
+  ```
+  **Response**:
+  ```js
+  {
+    ID = "Ok"
+  }
+  ```
