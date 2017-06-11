@@ -17,11 +17,23 @@ Option | Description
 * Enables sender signature on sent messages in the channel.  
 
   ```lua
-  toggleChannelInvites(1234567890, 1)
+  toggleChannelSignMessages(1234567890, 1)
+  ```
+  **Response**:
+  ```js
+  {
+    ID = "Ok"
+  }
   ```
 
 * Disables sender signature on sent messages in the channel.  
 
   ```lua
-  toggleChannelInvites(1234567890, 0)
+  toggleChannelSignMessages(1234567890, 0)
+  ```
+  **Response**:
+  ```js
+  {
+    ID = "Ok"
+  }
   ```
