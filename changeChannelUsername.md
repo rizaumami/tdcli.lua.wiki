@@ -16,7 +16,7 @@ Option | Description
 * Change channel `1234567890` username to `foulchan`.  
 
   ```lua
-  changeChannelUsername(channel_id, 'foulchan')
+  changeChannelUsername(1234567890, 'foulchan')
   ```
   **Response**:
   ```js
@@ -28,7 +28,7 @@ Option | Description
 * Remove channel `1234567890` username.  
 
   ```lua
-  changeChannelUsername(channel_id, '')
+  changeChannelUsername(1234567890, '')
   ```
   **Response**:
   ```js
