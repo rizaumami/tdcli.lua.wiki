@@ -14,14 +14,26 @@ Option | Description
 
 ## Example
 
-* Gives right to invite new members to all current members of the channel.  
+* Gives right to invite new members to all current members of the supergroup.  
 
   ```lua
   toggleChannelInvites(1234567890, 1)
   ```
+  **Response**:
+  ```js
+  {
+    ID = "Ok"
+  }
+  ```
 
-* Revokes right to invite new members to all current members of the channel.  
+* Revokes right to invite new members to all current members of the supergroup.  
 
   ```lua
   toggleChannelInvites(1234567890, 0)
+  ```
+  **Response**:
+  ```js
+  {
+    ID = "Ok"
+  }
   ```
