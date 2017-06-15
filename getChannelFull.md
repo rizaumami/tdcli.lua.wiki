@@ -13,7 +13,7 @@ Option | Description
 * Get full information about `-1001006631380` channel.
 
   ```lua
-  getChannelFull(1234567890)
+  getChannelFull(-1001006631380)
   ```
   **Returns**:
   
