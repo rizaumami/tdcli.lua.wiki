@@ -27,7 +27,7 @@ Option | Description
   ```lua
   sendText(-1001120734798, 0, 0, 1, nil, '<b>bold</b>\n<i>italic</i>\n<code>monospace</code>', 1, 'html')  
   ```
-**Returns**:
+  **Returns**:
   
   ```js
   {
