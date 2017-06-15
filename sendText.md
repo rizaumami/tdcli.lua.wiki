@@ -25,17 +25,144 @@ Option | Description
 * Send HTML formatted text message.
 
   ```lua
-  sendText(1234567890, 0, 0, 1, nil, '<b>bold</b>\n<i>italic</i>\n<code>monospace</code>', 1, 'html')  
+  sendText(-1001120734798, 0, 0, 1, nil, '<b>bold</b>\n<i>italic</i>\n<code>monospace</code>', 1, 'html')  
+  ```
+**Returns**:
+  
+  ```js
+  {
+    ID = "Message",
+    can_be_deleted_ = true,
+    can_be_edited_ = false,
+    chat_id_ = "-1001120734798",
+    content_ = {
+      ID = "MessageText",
+      entities_ = {
+        {
+          ID = "MessageEntityItalic",
+          length_ = 6,
+          offset_ = 5
+        },
+        {
+          ID = "MessageEntityCode",
+          length_ = 9,
+          offset_ = 12
+        },
+        [0] = {
+          ID = "MessageEntityBold",
+          length_ = 4,
+          offset_ = 0
+        }
+      },
+      text_ = "bold\nitalic\nmonospace",
+      web_page_ = false
+    },
+    date_ = 1497539303,
+    edit_date_ = 0,
+    forward_info_ = false,
+    id_ = "1572864000000001",
+    is_post_ = false,
+    reply_markup_ = false,
+    reply_to_message_id_ = 0,
+    send_state_ = {
+      ID = "MessageIsBeingSent"
+    },
+    sender_user_id_ = 194211431,
+    ttl_ = 0,
+    ttl_expires_in_ = 0,
+    via_bot_user_id_ = 0,
+    views_ = 0
+  }
   ```
 
 * Send Markdown formatted text message.
 
   ```lua
-  sendText(1234567890, 0, 0, 1, nil, '*bold*\n_italic_\n`monospace`', 1, 'md')  
+  sendText(-1001120734798, 0, 0, 1, nil, '*bold*\n_italic_\n`monospace`', 1, 'md')  
+  ```
+
+  **Returns**:
+  
+  ```js
+  {
+    ID = "Message",
+    can_be_deleted_ = true,
+    can_be_edited_ = false,
+    chat_id_ = "-1001120734798",
+    content_ = {
+      ID = "MessageText",
+      entities_ = {
+        {
+          ID = "MessageEntityItalic",
+          length_ = 6,
+          offset_ = 5
+        },
+        {
+          ID = "MessageEntityCode",
+          length_ = 9,
+          offset_ = 12
+        },
+        [0] = {
+          ID = "MessageEntityBold",
+          length_ = 4,
+          offset_ = 0
+        }
+      },
+      text_ = "bold\nitalic\nmonospace",
+      web_page_ = false
+    },
+    date_ = 1497539339,
+    edit_date_ = 0,
+    forward_info_ = false,
+    id_ = "1572864001048577",
+    is_post_ = false,
+    reply_markup_ = false,
+    reply_to_message_id_ = 0,
+    send_state_ = {
+      ID = "MessageIsBeingSent"
+    },
+    sender_user_id_ = 194211431,
+    ttl_ = 0,
+    ttl_expires_in_ = 0,
+    via_bot_user_id_ = 0,
+    views_ = 0
+  }
   ```
 
 * Reply message 17.
 
   ```lua
-  sendText(1234567890, 17, 0, 1, nil, 'Replied this message', 1, 'md')  
+  sendText(-1001120734798, 17, 0, 1, nil, 'Replied this message', 1, 'md')  
+  ```
+
+  **Returns**:
+  
+  ```js
+  {
+    ID = "Message",
+    can_be_deleted_ = true,
+    can_be_edited_ = false,
+    chat_id_ = "-1001120734798",
+    content_ = {
+      ID = "MessageText",
+      entities_ = {},
+      text_ = "Replied this message",
+      web_page_ = false
+    },
+    date_ = 1497539452,
+    edit_date_ = 0,
+    forward_info_ = false,
+    id_ = "1572864000000001",
+    is_post_ = false,
+    reply_markup_ = false,
+    reply_to_message_id_ = 28311552,
+    send_state_ = {
+      ID = "MessageIsBeingSent"
+    },
+    sender_user_id_ = 194211431,
+    ttl_ = 0,
+    ttl_expires_in_ = 0,
+    via_bot_user_id_ = 0,
+    views_ = 0
+  }
   ```
