@@ -10,6 +10,27 @@ Option | Description
 
 ## Example
 
-```lua
-getChannel(1234567890)
-```
+* Get information about `-1001006631380` channel.
+
+  ```lua
+  getChannel(-1001006631380)
+  ```
+
+  **Returns**:
+  
+  ```js
+  {
+    ID = "Channel",
+    anyone_can_invite_ = false,
+    date_ = 1497538069,
+    id_ = 1006631380,
+    is_supergroup_ = false,
+    is_verified_ = false,
+    restriction_reason_ = false,
+    sign_messages_ = false,
+    status_ = {
+      ID = "ChatMemberStatusMember"
+    },
+    username_ = "pegelinux"
+  }
+  ```
