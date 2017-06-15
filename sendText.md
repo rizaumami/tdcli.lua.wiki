@@ -129,10 +129,10 @@ Option | Description
   }
   ```
 
-* Reply message 17.
+* Reply message 28311552.
 
   ```lua
-  sendText(-1001120734798, 17, 0, 1, nil, 'Replied this message', 1, 'md')  
+  sendText(-1001120734798, 28311552, 0, 1, nil, 'Replied this message', 1, 'md')  
   ```
 
   **Returns**:
