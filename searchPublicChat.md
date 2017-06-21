@@ -170,7 +170,4 @@ Option | Description
     },
     unread_count_ = 0
   }
-```
-  
-
-
+  ```
